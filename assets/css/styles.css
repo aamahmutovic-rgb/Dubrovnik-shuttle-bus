@@ -630,6 +630,6 @@ table { width: 100%; border-collapse: collapse; }
 [hidden] { display: none !important; }
 
 /* Tables inside blog articles (timetables, comparisons) */
-.blog-article > table { margin: 12px 0 20px; font-size: .95rem; font-variant-numeric: tabular-nums; }
-.blog-article > table th, .blog-article > table td { padding: 9px 12px 9px 0; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
-.blog-article > table th { font-weight: 600; border-bottom: 2px solid var(--ink, #14202b); }
+.blog-content table { margin: 12px 0 20px; font-size: .95rem; font-variant-numeric: tabular-nums; }
+.blog-content table th, .blog-content table td { padding: 9px 12px 9px 0; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+.blog-content table th { font-weight: 600; border-bottom: 2px solid var(--ink, #14202b); }
