@@ -38,9 +38,25 @@
     app.replaceChildren(el("section", null, form)); (first ? code : pass).focus();
   }
 
-  const waText = (g, grp) => g.dir === "A"
-    ? `Hello ${g.name}, this is Dubrovnik Shuttle. Your ${grp.kind === "shared" ? "van leaves the airport at " + grp.trip : "driver waits for flight " + g.flight} on ${g.date}. Drop-off: ${g.where}. If your flight is late, please reply here.`
-    : `Hello ${g.name}, this is Dubrovnik Shuttle. Your pickup is on ${g.date} at ${g.at}, ${g.where}. Please be there 5 minutes early and reply here to confirm.`;
+  /* Ready messages for a guest (English, sent by hand in WhatsApp). Label = what the operator sees, text = what the guest gets. */
+  const first = (n) => String(n).trim().split(/\s+/)[0], nice = (d) => new Date(d + "T12:00:00Z").toLocaleDateString("en-GB", { weekday: "long", day: "numeric", month: "long", timeZone: "UTC" });
+  const TEMPLATES = [
+    ["Vrijeme pick-upa (večer prije)", (g, grp) => g.kind === "tour"
+      ? `Hello ${first(g.name)}, this is Dubrovnik Shuttle. Tomorrow, ${nice(g.date)}, we pick you up at ${g.at} at ${g.where || "your accommodation"}. Please bring your passports. Reply here to confirm, see you in the morning!`
+      : g.dir === "A"
+        ? `Hello ${first(g.name)}, this is Dubrovnik Shuttle. We are ready for your arrival on ${nice(g.date)}${g.flight ? ", flight " + g.flight : ""}. After baggage claim walk to the arrivals hall exit, your driver holds a Dubrovnik Shuttle sign. ${grp.kind === "shared" ? "The van leaves at " + grp.trip + " and drops you at " + g.where + "." : "We drive you straight to " + (g.where || "your address") + "."} If your flight is late we wait, no need to do anything.`
+        : `Hello ${first(g.name)}, this is Dubrovnik Shuttle. Your pickup tomorrow, ${nice(g.date)}, is at ${g.at} at ${g.where}. Please be there 5 minutes early with your luggage. Reply here to confirm. Booking ${g.ref}.`],
+    ["Vozač kreće", (g) => g.dir === "A"
+      ? `Hello ${first(g.name)}, welcome to Dubrovnik! Your driver is waiting at the arrivals hall exit with a Dubrovnik Shuttle sign. Write here if you cannot find us.`
+      : `Hello ${first(g.name)}, your driver is on the way and will be at ${g.where} at ${g.at}. Look for the Dubrovnik Shuttle van. Write here if you need anything.`],
+    ["Kasnimo nekoliko minuta", (g) => `Hello ${first(g.name)}, this is Dubrovnik Shuttle. We are running about 10 minutes late because of traffic. Sorry for the wait${g.dir === "D" ? ", you will still reach the airport in good time" : ""}. Please stay at ${g.where || "the pickup point"}.`],
+    ["Depozit za izlet (podaci za uplatu)", (g) => `Hello ${first(g.name)}, thank you for booking your day tour on ${nice(g.date)} (booking ${g.ref}). To confirm the date we take a deposit of €${g.due || 50}. Payment details: [UPIŠI PODATKE ZA UPLATU]. The remaining amount is paid on the day of the tour. Let us know when it is done.`, (g) => g.kind === "tour"],
+    ["Depozit primljen", (g) => `Hello ${first(g.name)}, we have received your deposit. Your day tour on ${nice(g.date)} is confirmed, pickup at ${g.at} at ${g.where || "your accommodation"}. We write again the evening before. Booking ${g.ref}.`, (g) => g.kind === "tour"],
+    ["Cijena na upit", (g) => `Hello ${first(g.name)}, thank you for your request (${g.ref}) for ${nice(g.date)}. The price for your group is €[UPIŠI CIJENU], everything included. Shall we confirm it?`, (g) => g.price == null],
+    ["Hvala i recenzija", (g) => `Hello ${first(g.name)}, thank you for travelling with Dubrovnik Shuttle! We hope everything went well. If you have a minute, a short review helps a small family business a lot: [UPIŠI LINK ZA RECENZIJU]. Have a safe trip home.`],
+    ["Otkazano", (g) => `Hello ${first(g.name)}, your booking ${g.ref} for ${nice(g.date)} is cancelled as requested, nothing is charged. We hope to drive you another time.`],
+  ];
+  const waLink = (g, text) => `https://wa.me/${g.phone.replace(/\D/g, "").replace(/^0+/, "")}?text=${encodeURIComponent(text)}`;
 
   function guest(g, grp) {
     const opt = g.options || {}, on = [["medjugorje", "Međugorje"], ["extraStop", "dodatna stanica"], ["spanishGuide", "španjolski vodič"]].filter(([k]) => opt[k]).map((x) => x[1]);
@@ -51,7 +67,8 @@
       el("p", { className: "m", textContent: `${g.ref}, ${pay}${dep}, ${g.phone}, ${g.email}` }),
       on.length ? el("p", { className: "m", textContent: "Dodatno: " + on.join(", ") }) : null,
       g.notes ? el("p", { className: "m", textContent: "Napomena: " + g.notes }) : null,
-      el("p", null, el("a", { href: `https://wa.me/${g.phone.replace(/\D/g, "").replace(/^0+/, "")}?text=${encodeURIComponent(waText(g, grp))}`, target: "_blank", rel: "noopener", textContent: "Pošalji vrijeme na WhatsApp" })));
+      el("p", null, el("a", { href: waLink(g, TEMPLATES[0][1](g, grp)), target: "_blank", rel: "noopener", textContent: "Pošalji vrijeme na WhatsApp" })),
+      el("details", null, el("summary", { className: "m", textContent: "Ostale poruke gostu" }), el("ul", { className: "tpl" }, ...TEMPLATES.slice(1).filter((t) => !t[2] || t[2](g)).map((t) => el("li", null, el("a", { href: waLink(g, t[1](g, grp)), target: "_blank", rel: "noopener", textContent: t[0] }))))));
     if (g.status === "awaiting") { const b = el("button", { textContent: g.price == null ? "Dogovoreno" : "Depozit plaćen" }); b.onclick = () => show({ act: "paid", ref: g.ref }); box.append(b); }
     const ask = el("button", { className: "link m", textContent: "Otkaži" });
     ask.onclick = () => { const yes = el("button", { textContent: `Da, otkaži cijelu rezervaciju ${g.ref}` }); yes.onclick = () => show({ act: "cancel", ref: g.ref }); ask.replaceWith(yes); yes.focus(); };
