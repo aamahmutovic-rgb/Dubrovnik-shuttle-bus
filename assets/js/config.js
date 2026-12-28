@@ -20,7 +20,7 @@ window.SITE_CONFIG = {
   },
 
   currency: "EUR",
-  locale: "en-GB",
+  locale: window.DS_LOCALE || "en-GB",   // follows the page language (assets/js/i18n/tx.js)
 
   /* Booking API. Only on our own site: a preview or a file opened from disk runs in demo mode and sends nothing.
      Now: Supabase function (supabase/functions/shuttle). For the PHP version on classic hosting set base to "/api/" and key to "".

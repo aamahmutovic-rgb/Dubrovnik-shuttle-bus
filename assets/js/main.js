@@ -5,18 +5,9 @@
   const cfg = window.SITE_CONFIG;
   const { t, money } = window.BookingI18n;
 
-  // ---- Static copy translation (only when a non-English dictionary is loaded) ----
-  const lang = (document.documentElement.lang || "en").slice(0, 2);
-  if (lang !== "en" && window.I18N[lang]) {
-    document.querySelectorAll("[data-i18n]").forEach((el) => {
-      const v = window.I18N[lang][el.dataset.i18n];
-      if (v != null) el.textContent = v;
-    });
-  }
-
   // ---- Brand + contact placeholders from config ----
   document.querySelectorAll("[data-brand-name]").forEach((el) => (el.textContent = cfg.brand.name));
-  document.querySelectorAll("[data-contact]").forEach((el) => (el.textContent = cfg.contact[el.dataset.contact]));
+  document.querySelectorAll("[data-contact]").forEach((el) => (el.textContent = tx(cfg.contact[el.dataset.contact])));
   const wa = `https://wa.me/${cfg.contact.whatsapp}?text=${encodeURIComponent(t("wa.general"))}`;
   document.querySelectorAll("[data-wa-link]").forEach((a) => (a.href = wa));
   document.querySelectorAll("[data-tel-link]").forEach((a) => (a.href = "tel:" + cfg.contact.phoneLink));
@@ -33,7 +24,8 @@
   // ---- Rates table + vehicle cards (built from config, so prices stay in one place) ----
   const tpl = (k, vars) => t(k).replace(/\{(\w+)\}/g, (_, v) => vars[v]);
   const sh = cfg.shared;
-  const photo = (id) => (cfg.vehiclePhotos || {})[id];
+  const root = document.documentElement.dataset.root || "";      // "../" on /de/, /es/ ... pages
+  const photo = (id) => { const p = (cfg.vehiclePhotos || {})[id]; return p && p.startsWith("assets/") ? root + p : p; };
   const services = [
     { mode: "shared", id: "shared", name: t("svc.shared"), pax: t("svc.paxShared"), paxNum: "1–" + sh.maxPassengers, bags: t("svc.bagsShared"),
       price: money(sh.pricePerAdult), per: t("svc.perPerson"), note: tpl("svc.group", { n: sh.groupFrom, price: money(sh.groupPricePerAdult) }), desc: t("svc.desc.shared"), tag: t("svc.tag.shared"),
@@ -82,7 +74,7 @@
   if (list) {
     list.innerHTML = cfg.otherDestinations.map((d) => `
       <tr>
-        <th scope="row">${d.label} <span class="fare-country">${d.country === "ME" ? "Montenegro" : "Croatia"}</span></th>
+        <th scope="row">${tx(d.label)} <span class="fare-country">${d.country === "ME" ? tx("Montenegro") : tx("Croatia")}</span></th>
         <td>${d.duration}</td>
         <td class="fare-price"><strong>${money(d.priceFrom.car)}</strong></td>
         <td class="fare-action"><button type="button" class="btn btn-outline btn-sm" data-dest="${d.id}">${t("routes.book")}</button></td>
@@ -118,8 +110,4 @@
   if (sticky && card && "IntersectionObserver" in window) {
     new IntersectionObserver(([entry]) => sticky.classList.toggle("is-visible", !entry.isIntersecting), { threshold: 0 }).observe(card);
   }
-
-  // ---- PLACEHOLDER legal links ----
-  const links = { terms: "#", privacy: "#", cookies: "#", imprint: "#" }; // PLACEHOLDER URLs
-  document.querySelectorAll("[data-link]").forEach((a) => (a.href = links[a.dataset.link] || "#"));
 })();

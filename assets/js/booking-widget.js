@@ -27,11 +27,11 @@
 
   // ---------- populate selects ----------
   const fillSelect = (select, items) => {
-    select.innerHTML = items.map((i) => `<option value="${i.id}">${i.label}</option>`).join("");
+    select.innerHTML = items.map((i) => `<option value="${i.id}">${tx(i.label)}</option>`).join("");
   };
   fillSelect($("#f-zone"), window.DS_MAP.stops.map((st) => ({ id: st.id, label: `${st.n}. ${st.label}` })));
   fillSelect($("#f-from"), cfg.otherOrigins);
-  fillSelect($("#f-to"), cfg.otherDestinations.map((d) => ({ id: d.id, label: `${d.label} (${d.country})` })));
+  fillSelect($("#f-to"), cfg.otherDestinations.map((d) => ({ id: d.id, label: `${tx(d.label)} (${d.country})` })));
 
   const today = new Date();
   const isoToday = new Date(today.getTime() - today.getTimezoneOffset() * 60000).toISOString().slice(0, 10);
@@ -103,7 +103,7 @@
 
     // Text labels for route
     if (s.isOther && s.dest && s.origin) {
-      s.routeLabel = s.otherReverse ? `${s.dest.label} → ${s.origin.label}` : `${s.origin.label} → ${s.dest.label}`;
+      s.routeLabel = s.otherReverse ? `${tx(s.dest.label)} → ${tx(s.origin.label)}` : `${tx(s.origin.label)} → ${tx(s.dest.label)}`;
     } else {
       s.routeLabel = t("route." + s.route);
     }
@@ -333,6 +333,7 @@
   $("[data-next]").before(slot);
   const reasonText = (r) => t(dict["slot." + r] ? "slot." + r : "error.submit");
   function legText(l) {
+    if (l.stop) l = { ...l, stop: tx(l.stop) };      // the server answers with the English stop name
     if (l.type === "pickup") return l.from && l.from !== l.at ? t("leg.window", l) : t("leg.pickup", l);
     return t(l.type === "depart" ? "leg.depart" : "leg.landing", l);
   }
@@ -368,7 +369,7 @@
       const res = await BookingService.submit(payload);
       if (!res.ok) { err.textContent = reasonText(res.reason); err.hidden = false; return; }
       Analytics.track("booking_submitted", { route: s.route, mode: s.mode, value: q.total });
-      if (res.checkoutUrl) { window.location.href = res.checkoutUrl; return; }
+      if (res.checkoutUrl) { try { sessionStorage.setItem("ds_lang", lang); } catch (e) { /* private mode */ } window.location.href = res.checkoutUrl; return; }
       $("[data-done-text]").textContent = t(res.mailed || res.demo ? "done.text" : "done.text.nomail", { name: s.name.split(" ")[0], email: s.email }) + " " + (res.legs || []).map(legText).join(" ");
       $("[data-done-ref]").textContent = res.reference || "—";
       const demo = $("[data-done-demo]");
