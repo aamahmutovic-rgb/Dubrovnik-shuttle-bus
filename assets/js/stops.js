@@ -125,8 +125,8 @@
 
   const ph = input.dataset.i18nPlaceholder;
   if (ph) input.placeholder = t(ph);
-  const fold = (x) => x.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/đ/g, "d").replace(/[^a-z0-9 ]+/g, " ").replace(/\s+/g, " ").trim();
-  const index = PLACES.map((p) => ({ name: p[0], lat: p[1], lon: p[2], type: p[3], key: fold(p[0]) }));
+  const fold = (x) => x.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/đ/g, "d").replace(/ł/g, "l").replace(/[^a-z0-9 ]+/g, " ").replace(/\s+/g, " ").trim();
+  const index = PLACES.map((p) => { const name = p[3] === "a" ? tx(p[0]) : p[0]; return { name, lat: p[1], lon: p[2], type: p[3], key: fold(name === p[0] ? name : name + " " + p[0]) }; });
   const TYPE_ORDER = { a: 0, h: 1, s: 2 };
 
   function search(q) {
@@ -146,7 +146,7 @@
   }
 
   let items = [], active = -1, remoteTimer = null;
-  const TYPE_LABEL = { a: "Area", h: "Stay", s: "Street", r: "Address" };
+  const TYPE_LABEL = { a: tx("Area"), h: tx("Stay"), s: tx("Street"), r: tx("Address") };
 
   function openList(list) {
     items = list; active = -1;
@@ -181,7 +181,7 @@
           <p class="nearest-k">${t("stay.nearest")}</p>
           <p class="nearest-v"><strong>${esc(n.stop.label)}</strong> <span>${tpl("stay.walk", { m, min })}</span></p>
           ${n.stop.alt ? `<p class="nearest-v"><span>${t("stay.pickupNote")}</span></p>` : ""}
-          ${far ? `<p class="nearest-warn">${tpl("stay.far", { km: (cfg.sharedStopWarnMeters / 1000).toLocaleString("en") })}</p>` : ""}
+          ${far ? `<p class="nearest-warn">${tpl("stay.far", { km: (cfg.sharedStopWarnMeters / 1000).toLocaleString(cfg.locale) })}</p>` : ""}
           <a href="#stops" class="nearest-map">${t("stay.seeMap")}</a>
         </div>
       </div>`;

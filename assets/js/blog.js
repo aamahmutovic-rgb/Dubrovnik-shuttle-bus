@@ -10,6 +10,8 @@
  */
 (function () {
   const PRICES = { shared: 20, groupFrom: 3, group: 14, car: 45, van: 60, carMax: 3, vanMax: 8, sharedMax: 8 };
+  const tx = window.tx, eur = window.DS_eur;
+  const place = (name) => name.replace(/^[^(]+(?= \()/, (n) => tx(n));      // "Kotor (ME)": translate the town, keep the country
   const MAP = window.DS_MAP;
   const MAP_SRC = document.body.dataset.mapSrc || "../assets/img/map-dubrovnik.webp";
   const NS = "http://www.w3.org/2000/svg";
@@ -59,12 +61,12 @@
     const k = (x1 - x0) / 520; // marker scale so markers look the same at any zoom
 
     box.classList.add("bw", "bw-map");
-    box.innerHTML = `<p class="bw-title">${esc(box.dataset.title || "Our shared van stops in this area")}</p>
+    box.innerHTML = `<p class="bw-title">${esc(box.dataset.title || tx("Our shared van stops in this area"))}</p>
       <div class="bw-map-frame"></div>
-      <div class="bw-map-info" aria-live="polite"><p class="bw-hint">Tap a numbered stop to see what is nearby.</p></div>
+      <div class="bw-map-info" aria-live="polite"><p class="bw-hint">${tx("Tap a numbered stop to see what is nearby.")}</p></div>
       <div class="bw-chips"></div>
-      <p class="bw-src">Map data © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> contributors</p>`;
-    const svg = el("svg", { viewBox: `${x0} ${y0} ${x1 - x0} ${y1 - y0}`, role: "img", "aria-label": "Map of shared van stops" });
+      <p class="bw-src">${tx("Map data © {osm} contributors", { osm: '<a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>' })}</p>`;
+    const svg = el("svg", { viewBox: `${x0} ${y0} ${x1 - x0} ${y1 - y0}`, role: "img", "aria-label": tx("Map of shared van stops") });
     box.querySelector(".bw-map-frame").appendChild(svg);
     el("image", { href: MAP_SRC, x: 0, y: 0, width: MAP.w, height: MAP.h }, svg);
     el("polyline", { points: MAP.route, class: "bw-route-c", "stroke-width": 9 * k }, svg);
@@ -79,7 +81,7 @@
       const inView = s.x > x0 && s.x < x1 && s.y > y0 && s.y < y1;
       if (!inView) return;
       const main = ids.length === 0 || ids.includes(s.id);
-      const g = el("g", { class: "bw-stop" + (main ? "" : " is-dim"), "data-sid": s.id, transform: `translate(${s.x} ${s.y}) scale(${k})`, tabindex: 0, role: "button", "aria-label": `Stop ${s.n}: ${s.label}` }, svg);
+      const g = el("g", { class: "bw-stop" + (main ? "" : " is-dim"), "data-sid": s.id, transform: `translate(${s.x} ${s.y}) scale(${k})`, tabindex: 0, role: "button", "aria-label": `${tx("Stop")} ${s.n}: ${s.label}` }, svg);
       el("circle", { r: 26, class: "bw-hit" }, g);
       el("circle", { r: 15 }, g);
       const t = el("text", { "text-anchor": "middle", dy: "0.36em" }, g); t.textContent = s.n;
@@ -98,23 +100,23 @@
   // ---------- 2. Price calculator: shared vs private by group size ----------
   function cost(box) {
     box.classList.add("bw", "bw-cost");
-    box.innerHTML = `<p class="bw-title">Shared or private? Compare the price for your group</p>
-      <label class="bw-slider"><span>Travellers: <strong data-n>2</strong></span>
-        <input type="range" min="1" max="8" value="2" step="1" aria-label="Number of travellers"></label>
+    box.innerHTML = `<p class="bw-title">${tx("Shared or private? Compare the price for your group")}</p>
+      <label class="bw-slider"><span>${tx("Travellers")}: <strong data-n>2</strong></span>
+        <input type="range" min="1" max="8" value="2" step="1" aria-label="${tx("Number of travellers")}"></label>
       <div class="bw-bars" role="list"></div>
       <p class="bw-verdict" aria-live="polite"></p>
-      <details class="bw-table"><summary>Show as a table</summary><table><thead><tr><th>Travellers</th><th>Shared van</th><th>Private car</th><th>Private minivan</th></tr></thead><tbody></tbody></table></details>
-      <p class="bw-src">One way, airport ↔ Dubrovnik. Shared €${PRICES.shared} per person, or €${PRICES.group} each for ${PRICES.groupFrom} or more; private car €${PRICES.car} (up to ${PRICES.carMax}); minivan from €${PRICES.van} (up to ${PRICES.vanMax}).</p>`;
+      <details class="bw-table"><summary>${tx("Show as a table")}</summary><table><thead><tr><th>${tx("Travellers")}</th><th>${tx("Shared van")}</th><th>${tx("Private car")}</th><th>${tx("Private minivan")}</th></tr></thead><tbody></tbody></table></details>
+      <p class="bw-src">${tx("One way, airport ↔ Dubrovnik. Shared {shared} per person, or {group} each for {from} or more; private car {car} (up to {carMax}); minivan from {van} (up to {vanMax}).", { shared: eur(PRICES.shared), group: eur(PRICES.group), from: PRICES.groupFrom, car: eur(PRICES.car), carMax: PRICES.carMax, van: eur(PRICES.van), vanMax: PRICES.vanMax })}</p>`;
     const range = box.querySelector("input"), bars = box.querySelector(".bw-bars"), verdict = box.querySelector(".bw-verdict");
     const opts = (n) => [
-      { id: "shared", name: "Shared van", total: (n >= PRICES.groupFrom ? PRICES.group : PRICES.shared) * n, ok: n <= PRICES.sharedMax },
-      { id: "car", name: "Private car", total: PRICES.car, ok: n <= PRICES.carMax },
-      { id: "van", name: "Private minivan", total: PRICES.van, ok: n <= PRICES.vanMax },
+      { id: "shared", name: tx("Shared van"), total: (n >= PRICES.groupFrom ? PRICES.group : PRICES.shared) * n, ok: n <= PRICES.sharedMax },
+      { id: "car", name: tx("Private car"), total: PRICES.car, ok: n <= PRICES.carMax },
+      { id: "van", name: tx("Private minivan"), total: PRICES.van, ok: n <= PRICES.vanMax },
     ];
     const maxTotal = PRICES.group * 8;
     box.querySelector("tbody").innerHTML = Array.from({ length: 8 }, (_, i) => {
       const o = opts(i + 1);
-      return `<tr><td>${i + 1}</td>${o.map((x) => `<td>${x.ok ? "€" + x.total : "—"}</td>`).join("")}</tr>`;
+      return `<tr><td>${i + 1}</td>${o.map((x) => `<td>${x.ok ? eur(x.total) : "—"}</td>`).join("")}</tr>`;
     }).join("");
     function render() {
       const n = +range.value;
@@ -124,13 +126,13 @@
         <div class="bw-bar${x.ok ? "" : " is-na"}${x.id === best.id ? " is-best" : ""}" role="listitem" tabindex="0" data-id="${x.id}">
           <span class="bw-bar-name">${x.name}</span>
           <span class="bw-bar-track"><span class="bw-bar-fill" style="width:${x.ok ? Math.max(4, (x.total / maxTotal) * 100) : 0}%"></span></span>
-          <span class="bw-bar-val">${x.ok ? "€" + x.total : "Too small"}</span>
+          <span class="bw-bar-val">${x.ok ? eur(x.total) : tx("Too small")}</span>
         </div>`).join("");
       bars.querySelectorAll(".bw-bar").forEach((b) => {
         const x = o.find((q) => q.id === b.dataset.id);
-        bindTip(b, () => x.ok ? `<strong>${x.name}</strong><br>€${x.total} in total<br>€${(x.total / n).toFixed(2).replace(".00", "")} per person` : `<strong>${x.name}</strong><br>Not enough seats for ${n}`);
+        bindTip(b, () => x.ok ? `<strong>${x.name}</strong><br>${tx("{price} in total", { price: eur(x.total) })}<br>${tx("{price} per person", { price: eur(x.total / n) })}` : `<strong>${x.name}</strong><br>${tx("Not enough seats for {n}", { n })}`);
       });
-      verdict.innerHTML = `Best value for ${n} ${n === 1 ? "traveller" : "travellers"}: <strong>${best.name}</strong>, €${best.total} in total (€${(best.total / n).toFixed(2).replace(".00", "")} per person).`;
+      verdict.innerHTML = tx(n === 1 ? "Best value for 1 traveller: {name}, {price} in total." : "Best value for {n} travellers: {name}, {price} in total ({each} per person).", { n, name: `<strong>${best.name}</strong>`, price: eur(best.total), each: eur(best.total / n) });
     }
     range.addEventListener("input", render);
     render();
@@ -154,33 +156,33 @@
       { name: "Kotor (ME)", v: 105, label: "≈ 1 h 45", price: 180 },
       { name: "Budva (ME)", v: 135, label: "≈ 2 h 15", price: 250 },
       { name: "Split (HR)", v: 240, label: "≈ 4 h", price: 380 },
-    ].map((r) => ({ ...r, hl: box.dataset.highlight && r.name.startsWith(box.dataset.highlight), tip: `<strong>${r.name}</strong><br>Drive ${r.label}<br>Private car €${r.price}` }));
-    hbars(box, "Driving time from Dubrovnik", rows, "min", "Typical times without long border queues. Prices per private car (up to 3 passengers), one way.");
+    ].map((r) => ({ ...r, name: place(r.name), hl: box.dataset.highlight && r.name.startsWith(box.dataset.highlight), tip: `<strong>${place(r.name)}</strong><br>${tx("Drive")} ${r.label}<br>${tx("Private car")} ${eur(r.price)}` }));
+    hbars(box, tx("Driving time from Dubrovnik"), rows, "min", tx("Typical times without long border queues. Prices per private car (up to 3 passengers), one way."));
   }
   function areaTimes(box) {
     const rows = [
-      { name: "Old Town (Pile)", v: 30, label: "≈ 30 min" },
-      { name: "Gruž Port", v: 35, label: "≈ 35 min" },
+      { name: tx("Old Town (Pile)"), v: 30, label: "≈ 30 min" },
+      { name: tx("Gruž Port"), v: 35, label: "≈ 35 min" },
       { name: "Lapad", v: 38, label: "≈ 35–40 min" },
       { name: "Babin Kuk", v: 40, label: "≈ 40 min" },
-    ].map((r) => ({ ...r, hl: box.dataset.highlight && r.name.startsWith(box.dataset.highlight), tip: `<strong>${r.name}</strong><br>${r.label} from the airport<br>Shared van €${PRICES.shared} pp · Car €${PRICES.car}` }));
-    hbars(box, "Drive from Dubrovnik Airport", rows, "min", "Without traffic. Allow more in July and August.");
+    ].map((r) => ({ ...r, hl: box.dataset.highlight && r.name.startsWith(box.dataset.highlight), tip: `<strong>${r.name}</strong><br>${tx("{time} from the airport", { time: r.label })}<br>${tx("Shared van")} ${tx("{price} per person", { price: eur(PRICES.shared) })} · ${tx("Private car")} ${eur(PRICES.car)}` }));
+    hbars(box, tx("Drive from Dubrovnik Airport"), rows, "min", tx("Without traffic. Allow more in July and August."));
   }
 
   // ---------- 4. Arrival steps (click through) ----------
   function arrivalSteps(box) {
     const steps = [
-      { t: "Landing", d: "We already track your flight number and see the real landing time." },
-      { t: "Passport control", d: "Only for flights from outside the Schengen area (e.g. UK, Ireland). Can take a while at busy times." },
-      { t: "Baggage claim", d: "Collect your bags. The lost-and-found desk is in the same hall." },
-      { t: "Meet your driver", d: "In the arrivals hall: a sign with your name (private) or our logo (shared van). You have the driver's number on WhatsApp." },
-      { t: "On the way", d: "About 30 minutes to the Old Town, 35–40 minutes to Lapad, Babin Kuk or Gruž." },
+      { t: tx("Landing"), d: tx("We already track your flight number and see the real landing time.") },
+      { t: tx("Passport control"), d: tx("Only for flights from outside the Schengen area (e.g. UK, Ireland). Can take a while at busy times.") },
+      { t: tx("Baggage claim"), d: tx("Collect your bags. The lost-and-found desk is in the same hall.") },
+      { t: tx("Meet your driver"), d: tx("In the arrivals hall: a sign with your name (private) or our logo (shared van). You have the driver's number on WhatsApp.") },
+      { t: tx("On the way"), d: tx("About 30 minutes to the Old Town, 35–40 minutes to Lapad, Babin Kuk or Gruž.") },
     ];
     box.classList.add("bw", "bw-steps");
-    box.innerHTML = `<p class="bw-title">Your first hour in Dubrovnik, step by step</p>
+    box.innerHTML = `<p class="bw-title">${tx("Your first hour in Dubrovnik, step by step")}</p>
       <ol class="bw-step-list">${steps.map((s, i) => `<li><button type="button" data-i="${i}"><span class="bw-n">${i + 1}</span><span>${s.t}</span></button></li>`).join("")}</ol>
       <div class="bw-step-body" aria-live="polite"></div>
-      <div class="bw-step-nav"><button type="button" data-prev>← Back</button><button type="button" data-next>Next →</button></div>`;
+      <div class="bw-step-nav"><button type="button" data-prev>← ${tx("Back")}</button><button type="button" data-next>${tx("Next")} →</button></div>`;
     let cur = 0;
     const body = box.querySelector(".bw-step-body");
     const go = (i) => {

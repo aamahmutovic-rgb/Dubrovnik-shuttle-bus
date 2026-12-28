@@ -1,18 +1,903 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://dubrovnik-shuttle-bus.com/</loc></url>
-  <url><loc>https://dubrovnik-shuttle-bus.com/tours/</loc></url>
-  <url><loc>https://dubrovnik-shuttle-bus.com/tours/mostar-kravice.html</loc></url>
-  <url><loc>https://dubrovnik-shuttle-bus.com/tours/montenegro-perast-kotor.html</loc></url>
-  <url><loc>https://dubrovnik-shuttle-bus.com/blog/</loc></url>
-  <url><loc>https://dubrovnik-shuttle-bus.com/blog/dubrovnik-airport-to-lapad.html</loc></url>
-  <url><loc>https://dubrovnik-shuttle-bus.com/blog/dubrovnik-airport-to-babin-kuk.html</loc></url>
-  <url><loc>https://dubrovnik-shuttle-bus.com/blog/dubrovnik-airport-arrivals-guide.html</loc></url>
-  <url><loc>https://dubrovnik-shuttle-bus.com/blog/dubrovnik-airport-to-gruz-port.html</loc></url>
-  <url><loc>https://dubrovnik-shuttle-bus.com/blog/dubrovnik-to-kotor-transfer.html</loc></url>
-  <url><loc>https://dubrovnik-shuttle-bus.com/blog/dubrovnik-to-split-transfer.html</loc></url>
-  <url><loc>https://dubrovnik-shuttle-bus.com/blog/dubrovnik-to-kotor-by-bus.html</loc></url>
-  <url><loc>https://dubrovnik-shuttle-bus.com/blog/dubrovnik-to-mostar-by-bus.html</loc></url>
-  <url><loc>https://dubrovnik-shuttle-bus.com/terms.html</loc></url>
-  <url><loc>https://dubrovnik-shuttle-bus.com/privacy.html</loc></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://dubrovnik-shuttle-bus.com/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dubrovnik-shuttle-bus.com/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dubrovnik-shuttle-bus.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dubrovnik-shuttle-bus.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://dubrovnik-shuttle-bus.com/it/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://dubrovnik-shuttle-bus.com/pl/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://dubrovnik-shuttle-bus.com/pt/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dubrovnik-shuttle-bus.com/"/>
+  </url>
+  <url>
+    <loc>https://dubrovnik-shuttle-bus.com/tours/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dubrovnik-shuttle-bus.com/tours/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dubrovnik-shuttle-bus.com/de/tours/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dubrovnik-shuttle-bus.com/es/tours/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://dubrovnik-shuttle-bus.com/it/tours/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://dubrovnik-shuttle-bus.com/pl/tours/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://dubrovnik-shuttle-bus.com/pt/tours/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dubrovnik-shuttle-bus.com/tours/"/>
+  </url>
+  <url>
+    <loc>https://dubrovnik-shuttle-bus.com/tours/mostar-kravice.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dubrovnik-shuttle-bus.com/tours/mostar-kravice.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dubrovnik-shuttle-bus.com/de/tours/tagesausflug-mostar-kravice.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dubrovnik-shuttle-bus.com/es/tours/excursion-mostar-kravice.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://dubrovnik-shuttle-bus.com/it/tours/escursione-mostar-kravice.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://dubrovnik-shuttle-bus.com/pl/tours/wycieczka-mostar-kravice.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://dubrovnik-shuttle-bus.com/pt/tours/excursao-mostar-kravice.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dubrovnik-shuttle-bus.com/tours/mostar-kravice.html"/>
+  </url>
+  <url>
+    <loc>https://dubrovnik-shuttle-bus.com/tours/montenegro-perast-kotor.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dubrovnik-shuttle-bus.com/tours/montenegro-perast-kotor.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dubrovnik-shuttle-bus.com/de/tours/tagesausflug-montenegro-perast-kotor.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dubrovnik-shuttle-bus.com/es/tours/excursion-montenegro-perast-kotor.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://dubrovnik-shuttle-bus.com/it/tours/escursione-montenegro-perast-cattaro.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://dubrovnik-shuttle-bus.com/pl/tours/wycieczka-czarnogora-perast-kotor.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://dubrovnik-shuttle-bus.com/pt/tours/excursao-montenegro-perast-kotor.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dubrovnik-shuttle-bus.com/tours/montenegro-perast-kotor.html"/>
+  </url>
+  <url>
+    <loc>https://dubrovnik-shuttle-bus.com/blog/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dubrovnik-shuttle-bus.com/blog/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dubrovnik-shuttle-bus.com/de/blog/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dubrovnik-shuttle-bus.com/es/blog/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://dubrovnik-shuttle-bus.com/it/blog/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://dubrovnik-shuttle-bus.com/pl/blog/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://dubrovnik-shuttle-bus.com/pt/blog/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dubrovnik-shuttle-bus.com/blog/"/>
+  </url>
+  <url>
+    <loc>https://dubrovnik-shuttle-bus.com/blog/dubrovnik-airport-to-lapad.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dubrovnik-shuttle-bus.com/blog/dubrovnik-airport-to-lapad.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dubrovnik-shuttle-bus.com/de/blog/flughafen-dubrovnik-nach-lapad.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dubrovnik-shuttle-bus.com/es/blog/aeropuerto-dubrovnik-a-lapad.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://dubrovnik-shuttle-bus.com/it/blog/aeroporto-dubrovnik-lapad.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://dubrovnik-shuttle-bus.com/pl/blog/lotnisko-dubrownik-lapad.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://dubrovnik-shuttle-bus.com/pt/blog/aeroporto-dubrovnik-lapad.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dubrovnik-shuttle-bus.com/blog/dubrovnik-airport-to-lapad.html"/>
+  </url>
+  <url>
+    <loc>https://dubrovnik-shuttle-bus.com/blog/dubrovnik-airport-to-babin-kuk.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dubrovnik-shuttle-bus.com/blog/dubrovnik-airport-to-babin-kuk.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dubrovnik-shuttle-bus.com/de/blog/flughafen-dubrovnik-nach-babin-kuk.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dubrovnik-shuttle-bus.com/es/blog/aeropuerto-dubrovnik-a-babin-kuk.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://dubrovnik-shuttle-bus.com/it/blog/aeroporto-dubrovnik-babin-kuk.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://dubrovnik-shuttle-bus.com/pl/blog/lotnisko-dubrownik-babin-kuk.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://dubrovnik-shuttle-bus.com/pt/blog/aeroporto-dubrovnik-babin-kuk.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dubrovnik-shuttle-bus.com/blog/dubrovnik-airport-to-babin-kuk.html"/>
+  </url>
+  <url>
+    <loc>https://dubrovnik-shuttle-bus.com/blog/dubrovnik-airport-arrivals-guide.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dubrovnik-shuttle-bus.com/blog/dubrovnik-airport-arrivals-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dubrovnik-shuttle-bus.com/de/blog/ankunft-flughafen-dubrovnik.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dubrovnik-shuttle-bus.com/es/blog/llegada-aeropuerto-dubrovnik.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://dubrovnik-shuttle-bus.com/it/blog/arrivo-aeroporto-dubrovnik.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://dubrovnik-shuttle-bus.com/pl/blog/przylot-lotnisko-dubrownik.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://dubrovnik-shuttle-bus.com/pt/blog/chegada-aeroporto-dubrovnik.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dubrovnik-shuttle-bus.com/blog/dubrovnik-airport-arrivals-guide.html"/>
+  </url>
+  <url>
+    <loc>https://dubrovnik-shuttle-bus.com/blog/dubrovnik-airport-to-gruz-port.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dubrovnik-shuttle-bus.com/blog/dubrovnik-airport-to-gruz-port.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dubrovnik-shuttle-bus.com/de/blog/flughafen-dubrovnik-hafen-gruz.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dubrovnik-shuttle-bus.com/es/blog/aeropuerto-dubrovnik-puerto-gruz.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://dubrovnik-shuttle-bus.com/it/blog/aeroporto-dubrovnik-porto-gruz.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://dubrovnik-shuttle-bus.com/pl/blog/lotnisko-dubrownik-port-gruz.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://dubrovnik-shuttle-bus.com/pt/blog/aeroporto-dubrovnik-porto-gruz.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dubrovnik-shuttle-bus.com/blog/dubrovnik-airport-to-gruz-port.html"/>
+  </url>
+  <url>
+    <loc>https://dubrovnik-shuttle-bus.com/blog/dubrovnik-to-kotor-transfer.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dubrovnik-shuttle-bus.com/blog/dubrovnik-to-kotor-transfer.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dubrovnik-shuttle-bus.com/de/blog/transfer-dubrovnik-kotor.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dubrovnik-shuttle-bus.com/es/blog/traslado-dubrovnik-kotor.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://dubrovnik-shuttle-bus.com/it/blog/transfer-dubrovnik-cattaro-kotor.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://dubrovnik-shuttle-bus.com/pl/blog/transfer-dubrownik-kotor.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://dubrovnik-shuttle-bus.com/pt/blog/transfer-dubrovnik-kotor.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dubrovnik-shuttle-bus.com/blog/dubrovnik-to-kotor-transfer.html"/>
+  </url>
+  <url>
+    <loc>https://dubrovnik-shuttle-bus.com/blog/dubrovnik-to-split-transfer.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dubrovnik-shuttle-bus.com/blog/dubrovnik-to-split-transfer.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dubrovnik-shuttle-bus.com/de/blog/transfer-dubrovnik-split.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dubrovnik-shuttle-bus.com/es/blog/traslado-dubrovnik-split.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://dubrovnik-shuttle-bus.com/it/blog/transfer-dubrovnik-spalato-split.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://dubrovnik-shuttle-bus.com/pl/blog/transfer-dubrownik-split.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://dubrovnik-shuttle-bus.com/pt/blog/transfer-dubrovnik-split.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dubrovnik-shuttle-bus.com/blog/dubrovnik-to-split-transfer.html"/>
+  </url>
+  <url>
+    <loc>https://dubrovnik-shuttle-bus.com/blog/dubrovnik-to-kotor-by-bus.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dubrovnik-shuttle-bus.com/blog/dubrovnik-to-kotor-by-bus.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dubrovnik-shuttle-bus.com/de/blog/bus-dubrovnik-kotor.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dubrovnik-shuttle-bus.com/es/blog/autobus-dubrovnik-kotor.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://dubrovnik-shuttle-bus.com/it/blog/autobus-dubrovnik-cattaro-kotor.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://dubrovnik-shuttle-bus.com/pl/blog/autobus-dubrownik-kotor.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://dubrovnik-shuttle-bus.com/pt/blog/autocarro-dubrovnik-kotor.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dubrovnik-shuttle-bus.com/blog/dubrovnik-to-kotor-by-bus.html"/>
+  </url>
+  <url>
+    <loc>https://dubrovnik-shuttle-bus.com/blog/dubrovnik-to-mostar-by-bus.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dubrovnik-shuttle-bus.com/blog/dubrovnik-to-mostar-by-bus.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dubrovnik-shuttle-bus.com/de/blog/bus-dubrovnik-mostar.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dubrovnik-shuttle-bus.com/es/blog/autobus-dubrovnik-mostar.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://dubrovnik-shuttle-bus.com/it/blog/autobus-dubrovnik-mostar.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://dubrovnik-shuttle-bus.com/pl/blog/autobus-dubrownik-mostar.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://dubrovnik-shuttle-bus.com/pt/blog/autocarro-dubrovnik-mostar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dubrovnik-shuttle-bus.com/blog/dubrovnik-to-mostar-by-bus.html"/>
+  </url>
+  <url>
+    <loc>https://dubrovnik-shuttle-bus.com/terms.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dubrovnik-shuttle-bus.com/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dubrovnik-shuttle-bus.com/de/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dubrovnik-shuttle-bus.com/es/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://dubrovnik-shuttle-bus.com/it/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://dubrovnik-shuttle-bus.com/pl/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://dubrovnik-shuttle-bus.com/pt/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dubrovnik-shuttle-bus.com/terms.html"/>
+  </url>
+  <url>
+    <loc>https://dubrovnik-shuttle-bus.com/privacy.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dubrovnik-shuttle-bus.com/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dubrovnik-shuttle-bus.com/de/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dubrovnik-shuttle-bus.com/es/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://dubrovnik-shuttle-bus.com/it/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://dubrovnik-shuttle-bus.com/pl/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://dubrovnik-shuttle-bus.com/pt/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dubrovnik-shuttle-bus.com/privacy.html"/>
+  </url>
+  <url>
+    <loc>https://dubrovnik-shuttle-bus.com/de/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dubrovnik-shuttle-bus.com/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dubrovnik-shuttle-bus.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dubrovnik-shuttle-bus.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://dubrovnik-shuttle-bus.com/it/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://dubrovnik-shuttle-bus.com/pl/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://dubrovnik-shuttle-bus.com/pt/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dubrovnik-shuttle-bus.com/"/>
+  </url>
+  <url>
+    <loc>https://dubrovnik-shuttle-bus.com/de/tours/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dubrovnik-shuttle-bus.com/tours/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dubrovnik-shuttle-bus.com/de/tours/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dubrovnik-shuttle-bus.com/es/tours/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://dubrovnik-shuttle-bus.com/it/tours/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://dubrovnik-shuttle-bus.com/pl/tours/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://dubrovnik-shuttle-bus.com/pt/tours/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dubrovnik-shuttle-bus.com/tours/"/>
+  </url>
+  <url>
+    <loc>https://dubrovnik-shuttle-bus.com/de/tours/tagesausflug-mostar-kravice.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dubrovnik-shuttle-bus.com/tours/mostar-kravice.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dubrovnik-shuttle-bus.com/de/tours/tagesausflug-mostar-kravice.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dubrovnik-shuttle-bus.com/es/tours/excursion-mostar-kravice.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://dubrovnik-shuttle-bus.com/it/tours/escursione-mostar-kravice.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://dubrovnik-shuttle-bus.com/pl/tours/wycieczka-mostar-kravice.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://dubrovnik-shuttle-bus.com/pt/tours/excursao-mostar-kravice.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dubrovnik-shuttle-bus.com/tours/mostar-kravice.html"/>
+  </url>
+  <url>
+    <loc>https://dubrovnik-shuttle-bus.com/de/tours/tagesausflug-montenegro-perast-kotor.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dubrovnik-shuttle-bus.com/tours/montenegro-perast-kotor.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dubrovnik-shuttle-bus.com/de/tours/tagesausflug-montenegro-perast-kotor.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dubrovnik-shuttle-bus.com/es/tours/excursion-montenegro-perast-kotor.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://dubrovnik-shuttle-bus.com/it/tours/escursione-montenegro-perast-cattaro.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://dubrovnik-shuttle-bus.com/pl/tours/wycieczka-czarnogora-perast-kotor.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://dubrovnik-shuttle-bus.com/pt/tours/excursao-montenegro-perast-kotor.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dubrovnik-shuttle-bus.com/tours/montenegro-perast-kotor.html"/>
+  </url>
+  <url>
+    <loc>https://dubrovnik-shuttle-bus.com/de/blog/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dubrovnik-shuttle-bus.com/blog/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dubrovnik-shuttle-bus.com/de/blog/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dubrovnik-shuttle-bus.com/es/blog/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://dubrovnik-shuttle-bus.com/it/blog/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://dubrovnik-shuttle-bus.com/pl/blog/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://dubrovnik-shuttle-bus.com/pt/blog/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dubrovnik-shuttle-bus.com/blog/"/>
+  </url>
+  <url>
+    <loc>https://dubrovnik-shuttle-bus.com/de/blog/flughafen-dubrovnik-nach-lapad.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dubrovnik-shuttle-bus.com/blog/dubrovnik-airport-to-lapad.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dubrovnik-shuttle-bus.com/de/blog/flughafen-dubrovnik-nach-lapad.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dubrovnik-shuttle-bus.com/es/blog/aeropuerto-dubrovnik-a-lapad.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://dubrovnik-shuttle-bus.com/it/blog/aeroporto-dubrovnik-lapad.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://dubrovnik-shuttle-bus.com/pl/blog/lotnisko-dubrownik-lapad.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://dubrovnik-shuttle-bus.com/pt/blog/aeroporto-dubrovnik-lapad.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dubrovnik-shuttle-bus.com/blog/dubrovnik-airport-to-lapad.html"/>
+  </url>
+  <url>
+    <loc>https://dubrovnik-shuttle-bus.com/de/blog/flughafen-dubrovnik-nach-babin-kuk.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dubrovnik-shuttle-bus.com/blog/dubrovnik-airport-to-babin-kuk.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dubrovnik-shuttle-bus.com/de/blog/flughafen-dubrovnik-nach-babin-kuk.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dubrovnik-shuttle-bus.com/es/blog/aeropuerto-dubrovnik-a-babin-kuk.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://dubrovnik-shuttle-bus.com/it/blog/aeroporto-dubrovnik-babin-kuk.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://dubrovnik-shuttle-bus.com/pl/blog/lotnisko-dubrownik-babin-kuk.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://dubrovnik-shuttle-bus.com/pt/blog/aeroporto-dubrovnik-babin-kuk.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dubrovnik-shuttle-bus.com/blog/dubrovnik-airport-to-babin-kuk.html"/>
+  </url>
+  <url>
+    <loc>https://dubrovnik-shuttle-bus.com/de/blog/ankunft-flughafen-dubrovnik.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dubrovnik-shuttle-bus.com/blog/dubrovnik-airport-arrivals-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dubrovnik-shuttle-bus.com/de/blog/ankunft-flughafen-dubrovnik.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dubrovnik-shuttle-bus.com/es/blog/llegada-aeropuerto-dubrovnik.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://dubrovnik-shuttle-bus.com/it/blog/arrivo-aeroporto-dubrovnik.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://dubrovnik-shuttle-bus.com/pl/blog/przylot-lotnisko-dubrownik.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://dubrovnik-shuttle-bus.com/pt/blog/chegada-aeroporto-dubrovnik.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dubrovnik-shuttle-bus.com/blog/dubrovnik-airport-arrivals-guide.html"/>
+  </url>
+  <url>
+    <loc>https://dubrovnik-shuttle-bus.com/de/blog/flughafen-dubrovnik-hafen-gruz.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dubrovnik-shuttle-bus.com/blog/dubrovnik-airport-to-gruz-port.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dubrovnik-shuttle-bus.com/de/blog/flughafen-dubrovnik-hafen-gruz.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dubrovnik-shuttle-bus.com/es/blog/aeropuerto-dubrovnik-puerto-gruz.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://dubrovnik-shuttle-bus.com/it/blog/aeroporto-dubrovnik-porto-gruz.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://dubrovnik-shuttle-bus.com/pl/blog/lotnisko-dubrownik-port-gruz.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://dubrovnik-shuttle-bus.com/pt/blog/aeroporto-dubrovnik-porto-gruz.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dubrovnik-shuttle-bus.com/blog/dubrovnik-airport-to-gruz-port.html"/>
+  </url>
+  <url>
+    <loc>https://dubrovnik-shuttle-bus.com/de/blog/transfer-dubrovnik-kotor.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dubrovnik-shuttle-bus.com/blog/dubrovnik-to-kotor-transfer.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dubrovnik-shuttle-bus.com/de/blog/transfer-dubrovnik-kotor.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dubrovnik-shuttle-bus.com/es/blog/traslado-dubrovnik-kotor.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://dubrovnik-shuttle-bus.com/it/blog/transfer-dubrovnik-cattaro-kotor.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://dubrovnik-shuttle-bus.com/pl/blog/transfer-dubrownik-kotor.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://dubrovnik-shuttle-bus.com/pt/blog/transfer-dubrovnik-kotor.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dubrovnik-shuttle-bus.com/blog/dubrovnik-to-kotor-transfer.html"/>
+  </url>
+  <url>
+    <loc>https://dubrovnik-shuttle-bus.com/de/blog/transfer-dubrovnik-split.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dubrovnik-shuttle-bus.com/blog/dubrovnik-to-split-transfer.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dubrovnik-shuttle-bus.com/de/blog/transfer-dubrovnik-split.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dubrovnik-shuttle-bus.com/es/blog/traslado-dubrovnik-split.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://dubrovnik-shuttle-bus.com/it/blog/transfer-dubrovnik-spalato-split.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://dubrovnik-shuttle-bus.com/pl/blog/transfer-dubrownik-split.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://dubrovnik-shuttle-bus.com/pt/blog/transfer-dubrovnik-split.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dubrovnik-shuttle-bus.com/blog/dubrovnik-to-split-transfer.html"/>
+  </url>
+  <url>
+    <loc>https://dubrovnik-shuttle-bus.com/de/blog/bus-dubrovnik-kotor.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dubrovnik-shuttle-bus.com/blog/dubrovnik-to-kotor-by-bus.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dubrovnik-shuttle-bus.com/de/blog/bus-dubrovnik-kotor.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dubrovnik-shuttle-bus.com/es/blog/autobus-dubrovnik-kotor.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://dubrovnik-shuttle-bus.com/it/blog/autobus-dubrovnik-cattaro-kotor.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://dubrovnik-shuttle-bus.com/pl/blog/autobus-dubrownik-kotor.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://dubrovnik-shuttle-bus.com/pt/blog/autocarro-dubrovnik-kotor.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dubrovnik-shuttle-bus.com/blog/dubrovnik-to-kotor-by-bus.html"/>
+  </url>
+  <url>
+    <loc>https://dubrovnik-shuttle-bus.com/de/blog/bus-dubrovnik-mostar.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dubrovnik-shuttle-bus.com/blog/dubrovnik-to-mostar-by-bus.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dubrovnik-shuttle-bus.com/de/blog/bus-dubrovnik-mostar.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dubrovnik-shuttle-bus.com/es/blog/autobus-dubrovnik-mostar.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://dubrovnik-shuttle-bus.com/it/blog/autobus-dubrovnik-mostar.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://dubrovnik-shuttle-bus.com/pl/blog/autobus-dubrownik-mostar.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://dubrovnik-shuttle-bus.com/pt/blog/autocarro-dubrovnik-mostar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dubrovnik-shuttle-bus.com/blog/dubrovnik-to-mostar-by-bus.html"/>
+  </url>
+  <url>
+    <loc>https://dubrovnik-shuttle-bus.com/de/terms.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dubrovnik-shuttle-bus.com/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dubrovnik-shuttle-bus.com/de/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dubrovnik-shuttle-bus.com/es/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://dubrovnik-shuttle-bus.com/it/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://dubrovnik-shuttle-bus.com/pl/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://dubrovnik-shuttle-bus.com/pt/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dubrovnik-shuttle-bus.com/terms.html"/>
+  </url>
+  <url>
+    <loc>https://dubrovnik-shuttle-bus.com/de/privacy.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dubrovnik-shuttle-bus.com/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dubrovnik-shuttle-bus.com/de/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dubrovnik-shuttle-bus.com/es/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://dubrovnik-shuttle-bus.com/it/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://dubrovnik-shuttle-bus.com/pl/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://dubrovnik-shuttle-bus.com/pt/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dubrovnik-shuttle-bus.com/privacy.html"/>
+  </url>
+  <url>
+    <loc>https://dubrovnik-shuttle-bus.com/es/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dubrovnik-shuttle-bus.com/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dubrovnik-shuttle-bus.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dubrovnik-shuttle-bus.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://dubrovnik-shuttle-bus.com/it/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://dubrovnik-shuttle-bus.com/pl/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://dubrovnik-shuttle-bus.com/pt/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dubrovnik-shuttle-bus.com/"/>
+  </url>
+  <url>
+    <loc>https://dubrovnik-shuttle-bus.com/es/tours/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dubrovnik-shuttle-bus.com/tours/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dubrovnik-shuttle-bus.com/de/tours/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dubrovnik-shuttle-bus.com/es/tours/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://dubrovnik-shuttle-bus.com/it/tours/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://dubrovnik-shuttle-bus.com/pl/tours/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://dubrovnik-shuttle-bus.com/pt/tours/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dubrovnik-shuttle-bus.com/tours/"/>
+  </url>
+  <url>
+    <loc>https://dubrovnik-shuttle-bus.com/es/tours/excursion-mostar-kravice.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dubrovnik-shuttle-bus.com/tours/mostar-kravice.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dubrovnik-shuttle-bus.com/de/tours/tagesausflug-mostar-kravice.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dubrovnik-shuttle-bus.com/es/tours/excursion-mostar-kravice.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://dubrovnik-shuttle-bus.com/it/tours/escursione-mostar-kravice.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://dubrovnik-shuttle-bus.com/pl/tours/wycieczka-mostar-kravice.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://dubrovnik-shuttle-bus.com/pt/tours/excursao-mostar-kravice.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dubrovnik-shuttle-bus.com/tours/mostar-kravice.html"/>
+  </url>
+  <url>
+    <loc>https://dubrovnik-shuttle-bus.com/es/tours/excursion-montenegro-perast-kotor.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dubrovnik-shuttle-bus.com/tours/montenegro-perast-kotor.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dubrovnik-shuttle-bus.com/de/tours/tagesausflug-montenegro-perast-kotor.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dubrovnik-shuttle-bus.com/es/tours/excursion-montenegro-perast-kotor.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://dubrovnik-shuttle-bus.com/it/tours/escursione-montenegro-perast-cattaro.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://dubrovnik-shuttle-bus.com/pl/tours/wycieczka-czarnogora-perast-kotor.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://dubrovnik-shuttle-bus.com/pt/tours/excursao-montenegro-perast-kotor.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dubrovnik-shuttle-bus.com/tours/montenegro-perast-kotor.html"/>
+  </url>
+  <url>
+    <loc>https://dubrovnik-shuttle-bus.com/es/blog/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dubrovnik-shuttle-bus.com/blog/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dubrovnik-shuttle-bus.com/de/blog/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dubrovnik-shuttle-bus.com/es/blog/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://dubrovnik-shuttle-bus.com/it/blog/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://dubrovnik-shuttle-bus.com/pl/blog/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://dubrovnik-shuttle-bus.com/pt/blog/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dubrovnik-shuttle-bus.com/blog/"/>
+  </url>
+  <url>
+    <loc>https://dubrovnik-shuttle-bus.com/es/blog/aeropuerto-dubrovnik-a-lapad.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dubrovnik-shuttle-bus.com/blog/dubrovnik-airport-to-lapad.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dubrovnik-shuttle-bus.com/de/blog/flughafen-dubrovnik-nach-lapad.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dubrovnik-shuttle-bus.com/es/blog/aeropuerto-dubrovnik-a-lapad.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://dubrovnik-shuttle-bus.com/it/blog/aeroporto-dubrovnik-lapad.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://dubrovnik-shuttle-bus.com/pl/blog/lotnisko-dubrownik-lapad.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://dubrovnik-shuttle-bus.com/pt/blog/aeroporto-dubrovnik-lapad.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dubrovnik-shuttle-bus.com/blog/dubrovnik-airport-to-lapad.html"/>
+  </url>
+  <url>
+    <loc>https://dubrovnik-shuttle-bus.com/es/blog/aeropuerto-dubrovnik-a-babin-kuk.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dubrovnik-shuttle-bus.com/blog/dubrovnik-airport-to-babin-kuk.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dubrovnik-shuttle-bus.com/de/blog/flughafen-dubrovnik-nach-babin-kuk.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dubrovnik-shuttle-bus.com/es/blog/aeropuerto-dubrovnik-a-babin-kuk.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://dubrovnik-shuttle-bus.com/it/blog/aeroporto-dubrovnik-babin-kuk.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://dubrovnik-shuttle-bus.com/pl/blog/lotnisko-dubrownik-babin-kuk.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://dubrovnik-shuttle-bus.com/pt/blog/aeroporto-dubrovnik-babin-kuk.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dubrovnik-shuttle-bus.com/blog/dubrovnik-airport-to-babin-kuk.html"/>
+  </url>
+  <url>
+    <loc>https://dubrovnik-shuttle-bus.com/es/blog/llegada-aeropuerto-dubrovnik.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dubrovnik-shuttle-bus.com/blog/dubrovnik-airport-arrivals-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dubrovnik-shuttle-bus.com/de/blog/ankunft-flughafen-dubrovnik.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dubrovnik-shuttle-bus.com/es/blog/llegada-aeropuerto-dubrovnik.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://dubrovnik-shuttle-bus.com/it/blog/arrivo-aeroporto-dubrovnik.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://dubrovnik-shuttle-bus.com/pl/blog/przylot-lotnisko-dubrownik.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://dubrovnik-shuttle-bus.com/pt/blog/chegada-aeroporto-dubrovnik.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dubrovnik-shuttle-bus.com/blog/dubrovnik-airport-arrivals-guide.html"/>
+  </url>
+  <url>
+    <loc>https://dubrovnik-shuttle-bus.com/es/blog/aeropuerto-dubrovnik-puerto-gruz.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dubrovnik-shuttle-bus.com/blog/dubrovnik-airport-to-gruz-port.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dubrovnik-shuttle-bus.com/de/blog/flughafen-dubrovnik-hafen-gruz.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dubrovnik-shuttle-bus.com/es/blog/aeropuerto-dubrovnik-puerto-gruz.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://dubrovnik-shuttle-bus.com/it/blog/aeroporto-dubrovnik-porto-gruz.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://dubrovnik-shuttle-bus.com/pl/blog/lotnisko-dubrownik-port-gruz.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://dubrovnik-shuttle-bus.com/pt/blog/aeroporto-dubrovnik-porto-gruz.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dubrovnik-shuttle-bus.com/blog/dubrovnik-airport-to-gruz-port.html"/>
+  </url>
+  <url>
+    <loc>https://dubrovnik-shuttle-bus.com/es/blog/traslado-dubrovnik-kotor.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dubrovnik-shuttle-bus.com/blog/dubrovnik-to-kotor-transfer.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dubrovnik-shuttle-bus.com/de/blog/transfer-dubrovnik-kotor.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dubrovnik-shuttle-bus.com/es/blog/traslado-dubrovnik-kotor.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://dubrovnik-shuttle-bus.com/it/blog/transfer-dubrovnik-cattaro-kotor.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://dubrovnik-shuttle-bus.com/pl/blog/transfer-dubrownik-kotor.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://dubrovnik-shuttle-bus.com/pt/blog/transfer-dubrovnik-kotor.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dubrovnik-shuttle-bus.com/blog/dubrovnik-to-kotor-transfer.html"/>
+  </url>
+  <url>
+    <loc>https://dubrovnik-shuttle-bus.com/es/blog/traslado-dubrovnik-split.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dubrovnik-shuttle-bus.com/blog/dubrovnik-to-split-transfer.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dubrovnik-shuttle-bus.com/de/blog/transfer-dubrovnik-split.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dubrovnik-shuttle-bus.com/es/blog/traslado-dubrovnik-split.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://dubrovnik-shuttle-bus.com/it/blog/transfer-dubrovnik-spalato-split.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://dubrovnik-shuttle-bus.com/pl/blog/transfer-dubrownik-split.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://dubrovnik-shuttle-bus.com/pt/blog/transfer-dubrovnik-split.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dubrovnik-shuttle-bus.com/blog/dubrovnik-to-split-transfer.html"/>
+  </url>
+  <url>
+    <loc>https://dubrovnik-shuttle-bus.com/es/blog/autobus-dubrovnik-kotor.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dubrovnik-shuttle-bus.com/blog/dubrovnik-to-kotor-by-bus.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dubrovnik-shuttle-bus.com/de/blog/bus-dubrovnik-kotor.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dubrovnik-shuttle-bus.com/es/blog/autobus-dubrovnik-kotor.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://dubrovnik-shuttle-bus.com/it/blog/autobus-dubrovnik-cattaro-kotor.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://dubrovnik-shuttle-bus.com/pl/blog/autobus-dubrownik-kotor.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://dubrovnik-shuttle-bus.com/pt/blog/autocarro-dubrovnik-kotor.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dubrovnik-shuttle-bus.com/blog/dubrovnik-to-kotor-by-bus.html"/>
+  </url>
+  <url>
+    <loc>https://dubrovnik-shuttle-bus.com/es/blog/autobus-dubrovnik-mostar.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dubrovnik-shuttle-bus.com/blog/dubrovnik-to-mostar-by-bus.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dubrovnik-shuttle-bus.com/de/blog/bus-dubrovnik-mostar.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dubrovnik-shuttle-bus.com/es/blog/autobus-dubrovnik-mostar.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://dubrovnik-shuttle-bus.com/it/blog/autobus-dubrovnik-mostar.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://dubrovnik-shuttle-bus.com/pl/blog/autobus-dubrownik-mostar.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://dubrovnik-shuttle-bus.com/pt/blog/autocarro-dubrovnik-mostar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dubrovnik-shuttle-bus.com/blog/dubrovnik-to-mostar-by-bus.html"/>
+  </url>
+  <url>
+    <loc>https://dubrovnik-shuttle-bus.com/es/terms.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dubrovnik-shuttle-bus.com/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dubrovnik-shuttle-bus.com/de/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dubrovnik-shuttle-bus.com/es/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://dubrovnik-shuttle-bus.com/it/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://dubrovnik-shuttle-bus.com/pl/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://dubrovnik-shuttle-bus.com/pt/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dubrovnik-shuttle-bus.com/terms.html"/>
+  </url>
+  <url>
+    <loc>https://dubrovnik-shuttle-bus.com/es/privacy.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dubrovnik-shuttle-bus.com/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dubrovnik-shuttle-bus.com/de/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dubrovnik-shuttle-bus.com/es/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://dubrovnik-shuttle-bus.com/it/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://dubrovnik-shuttle-bus.com/pl/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://dubrovnik-shuttle-bus.com/pt/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dubrovnik-shuttle-bus.com/privacy.html"/>
+  </url>
+  <url>
+    <loc>https://dubrovnik-shuttle-bus.com/it/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dubrovnik-shuttle-bus.com/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dubrovnik-shuttle-bus.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dubrovnik-shuttle-bus.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://dubrovnik-shuttle-bus.com/it/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://dubrovnik-shuttle-bus.com/pl/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://dubrovnik-shuttle-bus.com/pt/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dubrovnik-shuttle-bus.com/"/>
+  </url>
+  <url>
+    <loc>https://dubrovnik-shuttle-bus.com/it/tours/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dubrovnik-shuttle-bus.com/tours/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dubrovnik-shuttle-bus.com/de/tours/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dubrovnik-shuttle-bus.com/es/tours/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://dubrovnik-shuttle-bus.com/it/tours/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://dubrovnik-shuttle-bus.com/pl/tours/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://dubrovnik-shuttle-bus.com/pt/tours/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dubrovnik-shuttle-bus.com/tours/"/>
+  </url>
+  <url>
+    <loc>https://dubrovnik-shuttle-bus.com/it/tours/escursione-mostar-kravice.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dubrovnik-shuttle-bus.com/tours/mostar-kravice.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dubrovnik-shuttle-bus.com/de/tours/tagesausflug-mostar-kravice.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dubrovnik-shuttle-bus.com/es/tours/excursion-mostar-kravice.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://dubrovnik-shuttle-bus.com/it/tours/escursione-mostar-kravice.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://dubrovnik-shuttle-bus.com/pl/tours/wycieczka-mostar-kravice.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://dubrovnik-shuttle-bus.com/pt/tours/excursao-mostar-kravice.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dubrovnik-shuttle-bus.com/tours/mostar-kravice.html"/>
+  </url>
+  <url>
+    <loc>https://dubrovnik-shuttle-bus.com/it/tours/escursione-montenegro-perast-cattaro.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dubrovnik-shuttle-bus.com/tours/montenegro-perast-kotor.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dubrovnik-shuttle-bus.com/de/tours/tagesausflug-montenegro-perast-kotor.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dubrovnik-shuttle-bus.com/es/tours/excursion-montenegro-perast-kotor.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://dubrovnik-shuttle-bus.com/it/tours/escursione-montenegro-perast-cattaro.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://dubrovnik-shuttle-bus.com/pl/tours/wycieczka-czarnogora-perast-kotor.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://dubrovnik-shuttle-bus.com/pt/tours/excursao-montenegro-perast-kotor.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dubrovnik-shuttle-bus.com/tours/montenegro-perast-kotor.html"/>
+  </url>
+  <url>
+    <loc>https://dubrovnik-shuttle-bus.com/it/blog/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dubrovnik-shuttle-bus.com/blog/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dubrovnik-shuttle-bus.com/de/blog/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dubrovnik-shuttle-bus.com/es/blog/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://dubrovnik-shuttle-bus.com/it/blog/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://dubrovnik-shuttle-bus.com/pl/blog/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://dubrovnik-shuttle-bus.com/pt/blog/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dubrovnik-shuttle-bus.com/blog/"/>
+  </url>
+  <url>
+    <loc>https://dubrovnik-shuttle-bus.com/it/blog/aeroporto-dubrovnik-lapad.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dubrovnik-shuttle-bus.com/blog/dubrovnik-airport-to-lapad.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dubrovnik-shuttle-bus.com/de/blog/flughafen-dubrovnik-nach-lapad.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dubrovnik-shuttle-bus.com/es/blog/aeropuerto-dubrovnik-a-lapad.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://dubrovnik-shuttle-bus.com/it/blog/aeroporto-dubrovnik-lapad.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://dubrovnik-shuttle-bus.com/pl/blog/lotnisko-dubrownik-lapad.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://dubrovnik-shuttle-bus.com/pt/blog/aeroporto-dubrovnik-lapad.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dubrovnik-shuttle-bus.com/blog/dubrovnik-airport-to-lapad.html"/>
+  </url>
+  <url>
+    <loc>https://dubrovnik-shuttle-bus.com/it/blog/aeroporto-dubrovnik-babin-kuk.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dubrovnik-shuttle-bus.com/blog/dubrovnik-airport-to-babin-kuk.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dubrovnik-shuttle-bus.com/de/blog/flughafen-dubrovnik-nach-babin-kuk.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dubrovnik-shuttle-bus.com/es/blog/aeropuerto-dubrovnik-a-babin-kuk.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://dubrovnik-shuttle-bus.com/it/blog/aeroporto-dubrovnik-babin-kuk.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://dubrovnik-shuttle-bus.com/pl/blog/lotnisko-dubrownik-babin-kuk.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://dubrovnik-shuttle-bus.com/pt/blog/aeroporto-dubrovnik-babin-kuk.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dubrovnik-shuttle-bus.com/blog/dubrovnik-airport-to-babin-kuk.html"/>
+  </url>
+  <url>
+    <loc>https://dubrovnik-shuttle-bus.com/it/blog/arrivo-aeroporto-dubrovnik.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dubrovnik-shuttle-bus.com/blog/dubrovnik-airport-arrivals-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dubrovnik-shuttle-bus.com/de/blog/ankunft-flughafen-dubrovnik.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dubrovnik-shuttle-bus.com/es/blog/llegada-aeropuerto-dubrovnik.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://dubrovnik-shuttle-bus.com/it/blog/arrivo-aeroporto-dubrovnik.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://dubrovnik-shuttle-bus.com/pl/blog/przylot-lotnisko-dubrownik.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://dubrovnik-shuttle-bus.com/pt/blog/chegada-aeroporto-dubrovnik.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dubrovnik-shuttle-bus.com/blog/dubrovnik-airport-arrivals-guide.html"/>
+  </url>
+  <url>
+    <loc>https://dubrovnik-shuttle-bus.com/it/blog/aeroporto-dubrovnik-porto-gruz.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dubrovnik-shuttle-bus.com/blog/dubrovnik-airport-to-gruz-port.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dubrovnik-shuttle-bus.com/de/blog/flughafen-dubrovnik-hafen-gruz.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dubrovnik-shuttle-bus.com/es/blog/aeropuerto-dubrovnik-puerto-gruz.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://dubrovnik-shuttle-bus.com/it/blog/aeroporto-dubrovnik-porto-gruz.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://dubrovnik-shuttle-bus.com/pl/blog/lotnisko-dubrownik-port-gruz.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://dubrovnik-shuttle-bus.com/pt/blog/aeroporto-dubrovnik-porto-gruz.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dubrovnik-shuttle-bus.com/blog/dubrovnik-airport-to-gruz-port.html"/>
+  </url>
+  <url>
+    <loc>https://dubrovnik-shuttle-bus.com/it/blog/transfer-dubrovnik-cattaro-kotor.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dubrovnik-shuttle-bus.com/blog/dubrovnik-to-kotor-transfer.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dubrovnik-shuttle-bus.com/de/blog/transfer-dubrovnik-kotor.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dubrovnik-shuttle-bus.com/es/blog/traslado-dubrovnik-kotor.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://dubrovnik-shuttle-bus.com/it/blog/transfer-dubrovnik-cattaro-kotor.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://dubrovnik-shuttle-bus.com/pl/blog/transfer-dubrownik-kotor.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://dubrovnik-shuttle-bus.com/pt/blog/transfer-dubrovnik-kotor.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dubrovnik-shuttle-bus.com/blog/dubrovnik-to-kotor-transfer.html"/>
+  </url>
+  <url>
+    <loc>https://dubrovnik-shuttle-bus.com/it/blog/transfer-dubrovnik-spalato-split.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dubrovnik-shuttle-bus.com/blog/dubrovnik-to-split-transfer.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dubrovnik-shuttle-bus.com/de/blog/transfer-dubrovnik-split.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dubrovnik-shuttle-bus.com/es/blog/traslado-dubrovnik-split.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://dubrovnik-shuttle-bus.com/it/blog/transfer-dubrovnik-spalato-split.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://dubrovnik-shuttle-bus.com/pl/blog/transfer-dubrownik-split.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://dubrovnik-shuttle-bus.com/pt/blog/transfer-dubrovnik-split.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dubrovnik-shuttle-bus.com/blog/dubrovnik-to-split-transfer.html"/>
+  </url>
+  <url>
+    <loc>https://dubrovnik-shuttle-bus.com/it/blog/autobus-dubrovnik-cattaro-kotor.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dubrovnik-shuttle-bus.com/blog/dubrovnik-to-kotor-by-bus.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dubrovnik-shuttle-bus.com/de/blog/bus-dubrovnik-kotor.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dubrovnik-shuttle-bus.com/es/blog/autobus-dubrovnik-kotor.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://dubrovnik-shuttle-bus.com/it/blog/autobus-dubrovnik-cattaro-kotor.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://dubrovnik-shuttle-bus.com/pl/blog/autobus-dubrownik-kotor.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://dubrovnik-shuttle-bus.com/pt/blog/autocarro-dubrovnik-kotor.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dubrovnik-shuttle-bus.com/blog/dubrovnik-to-kotor-by-bus.html"/>
+  </url>
+  <url>
+    <loc>https://dubrovnik-shuttle-bus.com/it/blog/autobus-dubrovnik-mostar.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dubrovnik-shuttle-bus.com/blog/dubrovnik-to-mostar-by-bus.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dubrovnik-shuttle-bus.com/de/blog/bus-dubrovnik-mostar.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dubrovnik-shuttle-bus.com/es/blog/autobus-dubrovnik-mostar.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://dubrovnik-shuttle-bus.com/it/blog/autobus-dubrovnik-mostar.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://dubrovnik-shuttle-bus.com/pl/blog/autobus-dubrownik-mostar.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://dubrovnik-shuttle-bus.com/pt/blog/autocarro-dubrovnik-mostar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dubrovnik-shuttle-bus.com/blog/dubrovnik-to-mostar-by-bus.html"/>
+  </url>
+  <url>
+    <loc>https://dubrovnik-shuttle-bus.com/it/terms.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dubrovnik-shuttle-bus.com/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dubrovnik-shuttle-bus.com/de/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dubrovnik-shuttle-bus.com/es/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://dubrovnik-shuttle-bus.com/it/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://dubrovnik-shuttle-bus.com/pl/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://dubrovnik-shuttle-bus.com/pt/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dubrovnik-shuttle-bus.com/terms.html"/>
+  </url>
+  <url>
+    <loc>https://dubrovnik-shuttle-bus.com/it/privacy.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dubrovnik-shuttle-bus.com/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dubrovnik-shuttle-bus.com/de/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dubrovnik-shuttle-bus.com/es/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://dubrovnik-shuttle-bus.com/it/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://dubrovnik-shuttle-bus.com/pl/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://dubrovnik-shuttle-bus.com/pt/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dubrovnik-shuttle-bus.com/privacy.html"/>
+  </url>
+  <url>
+    <loc>https://dubrovnik-shuttle-bus.com/pl/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dubrovnik-shuttle-bus.com/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dubrovnik-shuttle-bus.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dubrovnik-shuttle-bus.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://dubrovnik-shuttle-bus.com/it/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://dubrovnik-shuttle-bus.com/pl/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://dubrovnik-shuttle-bus.com/pt/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dubrovnik-shuttle-bus.com/"/>
+  </url>
+  <url>
+    <loc>https://dubrovnik-shuttle-bus.com/pl/tours/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dubrovnik-shuttle-bus.com/tours/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dubrovnik-shuttle-bus.com/de/tours/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dubrovnik-shuttle-bus.com/es/tours/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://dubrovnik-shuttle-bus.com/it/tours/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://dubrovnik-shuttle-bus.com/pl/tours/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://dubrovnik-shuttle-bus.com/pt/tours/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dubrovnik-shuttle-bus.com/tours/"/>
+  </url>
+  <url>
+    <loc>https://dubrovnik-shuttle-bus.com/pl/tours/wycieczka-mostar-kravice.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dubrovnik-shuttle-bus.com/tours/mostar-kravice.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dubrovnik-shuttle-bus.com/de/tours/tagesausflug-mostar-kravice.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dubrovnik-shuttle-bus.com/es/tours/excursion-mostar-kravice.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://dubrovnik-shuttle-bus.com/it/tours/escursione-mostar-kravice.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://dubrovnik-shuttle-bus.com/pl/tours/wycieczka-mostar-kravice.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://dubrovnik-shuttle-bus.com/pt/tours/excursao-mostar-kravice.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dubrovnik-shuttle-bus.com/tours/mostar-kravice.html"/>
+  </url>
+  <url>
+    <loc>https://dubrovnik-shuttle-bus.com/pl/tours/wycieczka-czarnogora-perast-kotor.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dubrovnik-shuttle-bus.com/tours/montenegro-perast-kotor.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dubrovnik-shuttle-bus.com/de/tours/tagesausflug-montenegro-perast-kotor.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dubrovnik-shuttle-bus.com/es/tours/excursion-montenegro-perast-kotor.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://dubrovnik-shuttle-bus.com/it/tours/escursione-montenegro-perast-cattaro.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://dubrovnik-shuttle-bus.com/pl/tours/wycieczka-czarnogora-perast-kotor.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://dubrovnik-shuttle-bus.com/pt/tours/excursao-montenegro-perast-kotor.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dubrovnik-shuttle-bus.com/tours/montenegro-perast-kotor.html"/>
+  </url>
+  <url>
+    <loc>https://dubrovnik-shuttle-bus.com/pl/blog/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dubrovnik-shuttle-bus.com/blog/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dubrovnik-shuttle-bus.com/de/blog/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dubrovnik-shuttle-bus.com/es/blog/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://dubrovnik-shuttle-bus.com/it/blog/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://dubrovnik-shuttle-bus.com/pl/blog/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://dubrovnik-shuttle-bus.com/pt/blog/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dubrovnik-shuttle-bus.com/blog/"/>
+  </url>
+  <url>
+    <loc>https://dubrovnik-shuttle-bus.com/pl/blog/lotnisko-dubrownik-lapad.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dubrovnik-shuttle-bus.com/blog/dubrovnik-airport-to-lapad.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dubrovnik-shuttle-bus.com/de/blog/flughafen-dubrovnik-nach-lapad.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dubrovnik-shuttle-bus.com/es/blog/aeropuerto-dubrovnik-a-lapad.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://dubrovnik-shuttle-bus.com/it/blog/aeroporto-dubrovnik-lapad.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://dubrovnik-shuttle-bus.com/pl/blog/lotnisko-dubrownik-lapad.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://dubrovnik-shuttle-bus.com/pt/blog/aeroporto-dubrovnik-lapad.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dubrovnik-shuttle-bus.com/blog/dubrovnik-airport-to-lapad.html"/>
+  </url>
+  <url>
+    <loc>https://dubrovnik-shuttle-bus.com/pl/blog/lotnisko-dubrownik-babin-kuk.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dubrovnik-shuttle-bus.com/blog/dubrovnik-airport-to-babin-kuk.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dubrovnik-shuttle-bus.com/de/blog/flughafen-dubrovnik-nach-babin-kuk.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dubrovnik-shuttle-bus.com/es/blog/aeropuerto-dubrovnik-a-babin-kuk.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://dubrovnik-shuttle-bus.com/it/blog/aeroporto-dubrovnik-babin-kuk.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://dubrovnik-shuttle-bus.com/pl/blog/lotnisko-dubrownik-babin-kuk.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://dubrovnik-shuttle-bus.com/pt/blog/aeroporto-dubrovnik-babin-kuk.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dubrovnik-shuttle-bus.com/blog/dubrovnik-airport-to-babin-kuk.html"/>
+  </url>
+  <url>
+    <loc>https://dubrovnik-shuttle-bus.com/pl/blog/przylot-lotnisko-dubrownik.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dubrovnik-shuttle-bus.com/blog/dubrovnik-airport-arrivals-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dubrovnik-shuttle-bus.com/de/blog/ankunft-flughafen-dubrovnik.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dubrovnik-shuttle-bus.com/es/blog/llegada-aeropuerto-dubrovnik.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://dubrovnik-shuttle-bus.com/it/blog/arrivo-aeroporto-dubrovnik.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://dubrovnik-shuttle-bus.com/pl/blog/przylot-lotnisko-dubrownik.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://dubrovnik-shuttle-bus.com/pt/blog/chegada-aeroporto-dubrovnik.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dubrovnik-shuttle-bus.com/blog/dubrovnik-airport-arrivals-guide.html"/>
+  </url>
+  <url>
+    <loc>https://dubrovnik-shuttle-bus.com/pl/blog/lotnisko-dubrownik-port-gruz.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dubrovnik-shuttle-bus.com/blog/dubrovnik-airport-to-gruz-port.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dubrovnik-shuttle-bus.com/de/blog/flughafen-dubrovnik-hafen-gruz.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dubrovnik-shuttle-bus.com/es/blog/aeropuerto-dubrovnik-puerto-gruz.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://dubrovnik-shuttle-bus.com/it/blog/aeroporto-dubrovnik-porto-gruz.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://dubrovnik-shuttle-bus.com/pl/blog/lotnisko-dubrownik-port-gruz.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://dubrovnik-shuttle-bus.com/pt/blog/aeroporto-dubrovnik-porto-gruz.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dubrovnik-shuttle-bus.com/blog/dubrovnik-airport-to-gruz-port.html"/>
+  </url>
+  <url>
+    <loc>https://dubrovnik-shuttle-bus.com/pl/blog/transfer-dubrownik-kotor.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dubrovnik-shuttle-bus.com/blog/dubrovnik-to-kotor-transfer.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dubrovnik-shuttle-bus.com/de/blog/transfer-dubrovnik-kotor.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dubrovnik-shuttle-bus.com/es/blog/traslado-dubrovnik-kotor.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://dubrovnik-shuttle-bus.com/it/blog/transfer-dubrovnik-cattaro-kotor.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://dubrovnik-shuttle-bus.com/pl/blog/transfer-dubrownik-kotor.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://dubrovnik-shuttle-bus.com/pt/blog/transfer-dubrovnik-kotor.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dubrovnik-shuttle-bus.com/blog/dubrovnik-to-kotor-transfer.html"/>
+  </url>
+  <url>
+    <loc>https://dubrovnik-shuttle-bus.com/pl/blog/transfer-dubrownik-split.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dubrovnik-shuttle-bus.com/blog/dubrovnik-to-split-transfer.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dubrovnik-shuttle-bus.com/de/blog/transfer-dubrovnik-split.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dubrovnik-shuttle-bus.com/es/blog/traslado-dubrovnik-split.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://dubrovnik-shuttle-bus.com/it/blog/transfer-dubrovnik-spalato-split.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://dubrovnik-shuttle-bus.com/pl/blog/transfer-dubrownik-split.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://dubrovnik-shuttle-bus.com/pt/blog/transfer-dubrovnik-split.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dubrovnik-shuttle-bus.com/blog/dubrovnik-to-split-transfer.html"/>
+  </url>
+  <url>
+    <loc>https://dubrovnik-shuttle-bus.com/pl/blog/autobus-dubrownik-kotor.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dubrovnik-shuttle-bus.com/blog/dubrovnik-to-kotor-by-bus.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dubrovnik-shuttle-bus.com/de/blog/bus-dubrovnik-kotor.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dubrovnik-shuttle-bus.com/es/blog/autobus-dubrovnik-kotor.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://dubrovnik-shuttle-bus.com/it/blog/autobus-dubrovnik-cattaro-kotor.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://dubrovnik-shuttle-bus.com/pl/blog/autobus-dubrownik-kotor.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://dubrovnik-shuttle-bus.com/pt/blog/autocarro-dubrovnik-kotor.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dubrovnik-shuttle-bus.com/blog/dubrovnik-to-kotor-by-bus.html"/>
+  </url>
+  <url>
+    <loc>https://dubrovnik-shuttle-bus.com/pl/blog/autobus-dubrownik-mostar.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dubrovnik-shuttle-bus.com/blog/dubrovnik-to-mostar-by-bus.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dubrovnik-shuttle-bus.com/de/blog/bus-dubrovnik-mostar.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dubrovnik-shuttle-bus.com/es/blog/autobus-dubrovnik-mostar.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://dubrovnik-shuttle-bus.com/it/blog/autobus-dubrovnik-mostar.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://dubrovnik-shuttle-bus.com/pl/blog/autobus-dubrownik-mostar.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://dubrovnik-shuttle-bus.com/pt/blog/autocarro-dubrovnik-mostar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dubrovnik-shuttle-bus.com/blog/dubrovnik-to-mostar-by-bus.html"/>
+  </url>
+  <url>
+    <loc>https://dubrovnik-shuttle-bus.com/pl/terms.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dubrovnik-shuttle-bus.com/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dubrovnik-shuttle-bus.com/de/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dubrovnik-shuttle-bus.com/es/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://dubrovnik-shuttle-bus.com/it/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://dubrovnik-shuttle-bus.com/pl/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://dubrovnik-shuttle-bus.com/pt/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dubrovnik-shuttle-bus.com/terms.html"/>
+  </url>
+  <url>
+    <loc>https://dubrovnik-shuttle-bus.com/pl/privacy.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dubrovnik-shuttle-bus.com/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dubrovnik-shuttle-bus.com/de/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dubrovnik-shuttle-bus.com/es/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://dubrovnik-shuttle-bus.com/it/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://dubrovnik-shuttle-bus.com/pl/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://dubrovnik-shuttle-bus.com/pt/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dubrovnik-shuttle-bus.com/privacy.html"/>
+  </url>
+  <url>
+    <loc>https://dubrovnik-shuttle-bus.com/pt/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dubrovnik-shuttle-bus.com/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dubrovnik-shuttle-bus.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dubrovnik-shuttle-bus.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://dubrovnik-shuttle-bus.com/it/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://dubrovnik-shuttle-bus.com/pl/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://dubrovnik-shuttle-bus.com/pt/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dubrovnik-shuttle-bus.com/"/>
+  </url>
+  <url>
+    <loc>https://dubrovnik-shuttle-bus.com/pt/tours/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dubrovnik-shuttle-bus.com/tours/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dubrovnik-shuttle-bus.com/de/tours/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dubrovnik-shuttle-bus.com/es/tours/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://dubrovnik-shuttle-bus.com/it/tours/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://dubrovnik-shuttle-bus.com/pl/tours/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://dubrovnik-shuttle-bus.com/pt/tours/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dubrovnik-shuttle-bus.com/tours/"/>
+  </url>
+  <url>
+    <loc>https://dubrovnik-shuttle-bus.com/pt/tours/excursao-mostar-kravice.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dubrovnik-shuttle-bus.com/tours/mostar-kravice.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dubrovnik-shuttle-bus.com/de/tours/tagesausflug-mostar-kravice.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dubrovnik-shuttle-bus.com/es/tours/excursion-mostar-kravice.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://dubrovnik-shuttle-bus.com/it/tours/escursione-mostar-kravice.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://dubrovnik-shuttle-bus.com/pl/tours/wycieczka-mostar-kravice.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://dubrovnik-shuttle-bus.com/pt/tours/excursao-mostar-kravice.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dubrovnik-shuttle-bus.com/tours/mostar-kravice.html"/>
+  </url>
+  <url>
+    <loc>https://dubrovnik-shuttle-bus.com/pt/tours/excursao-montenegro-perast-kotor.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dubrovnik-shuttle-bus.com/tours/montenegro-perast-kotor.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dubrovnik-shuttle-bus.com/de/tours/tagesausflug-montenegro-perast-kotor.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dubrovnik-shuttle-bus.com/es/tours/excursion-montenegro-perast-kotor.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://dubrovnik-shuttle-bus.com/it/tours/escursione-montenegro-perast-cattaro.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://dubrovnik-shuttle-bus.com/pl/tours/wycieczka-czarnogora-perast-kotor.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://dubrovnik-shuttle-bus.com/pt/tours/excursao-montenegro-perast-kotor.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dubrovnik-shuttle-bus.com/tours/montenegro-perast-kotor.html"/>
+  </url>
+  <url>
+    <loc>https://dubrovnik-shuttle-bus.com/pt/blog/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dubrovnik-shuttle-bus.com/blog/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dubrovnik-shuttle-bus.com/de/blog/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dubrovnik-shuttle-bus.com/es/blog/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://dubrovnik-shuttle-bus.com/it/blog/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://dubrovnik-shuttle-bus.com/pl/blog/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://dubrovnik-shuttle-bus.com/pt/blog/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dubrovnik-shuttle-bus.com/blog/"/>
+  </url>
+  <url>
+    <loc>https://dubrovnik-shuttle-bus.com/pt/blog/aeroporto-dubrovnik-lapad.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dubrovnik-shuttle-bus.com/blog/dubrovnik-airport-to-lapad.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dubrovnik-shuttle-bus.com/de/blog/flughafen-dubrovnik-nach-lapad.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dubrovnik-shuttle-bus.com/es/blog/aeropuerto-dubrovnik-a-lapad.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://dubrovnik-shuttle-bus.com/it/blog/aeroporto-dubrovnik-lapad.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://dubrovnik-shuttle-bus.com/pl/blog/lotnisko-dubrownik-lapad.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://dubrovnik-shuttle-bus.com/pt/blog/aeroporto-dubrovnik-lapad.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dubrovnik-shuttle-bus.com/blog/dubrovnik-airport-to-lapad.html"/>
+  </url>
+  <url>
+    <loc>https://dubrovnik-shuttle-bus.com/pt/blog/aeroporto-dubrovnik-babin-kuk.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dubrovnik-shuttle-bus.com/blog/dubrovnik-airport-to-babin-kuk.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dubrovnik-shuttle-bus.com/de/blog/flughafen-dubrovnik-nach-babin-kuk.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dubrovnik-shuttle-bus.com/es/blog/aeropuerto-dubrovnik-a-babin-kuk.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://dubrovnik-shuttle-bus.com/it/blog/aeroporto-dubrovnik-babin-kuk.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://dubrovnik-shuttle-bus.com/pl/blog/lotnisko-dubrownik-babin-kuk.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://dubrovnik-shuttle-bus.com/pt/blog/aeroporto-dubrovnik-babin-kuk.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dubrovnik-shuttle-bus.com/blog/dubrovnik-airport-to-babin-kuk.html"/>
+  </url>
+  <url>
+    <loc>https://dubrovnik-shuttle-bus.com/pt/blog/chegada-aeroporto-dubrovnik.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dubrovnik-shuttle-bus.com/blog/dubrovnik-airport-arrivals-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dubrovnik-shuttle-bus.com/de/blog/ankunft-flughafen-dubrovnik.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dubrovnik-shuttle-bus.com/es/blog/llegada-aeropuerto-dubrovnik.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://dubrovnik-shuttle-bus.com/it/blog/arrivo-aeroporto-dubrovnik.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://dubrovnik-shuttle-bus.com/pl/blog/przylot-lotnisko-dubrownik.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://dubrovnik-shuttle-bus.com/pt/blog/chegada-aeroporto-dubrovnik.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dubrovnik-shuttle-bus.com/blog/dubrovnik-airport-arrivals-guide.html"/>
+  </url>
+  <url>
+    <loc>https://dubrovnik-shuttle-bus.com/pt/blog/aeroporto-dubrovnik-porto-gruz.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dubrovnik-shuttle-bus.com/blog/dubrovnik-airport-to-gruz-port.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dubrovnik-shuttle-bus.com/de/blog/flughafen-dubrovnik-hafen-gruz.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dubrovnik-shuttle-bus.com/es/blog/aeropuerto-dubrovnik-puerto-gruz.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://dubrovnik-shuttle-bus.com/it/blog/aeroporto-dubrovnik-porto-gruz.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://dubrovnik-shuttle-bus.com/pl/blog/lotnisko-dubrownik-port-gruz.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://dubrovnik-shuttle-bus.com/pt/blog/aeroporto-dubrovnik-porto-gruz.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dubrovnik-shuttle-bus.com/blog/dubrovnik-airport-to-gruz-port.html"/>
+  </url>
+  <url>
+    <loc>https://dubrovnik-shuttle-bus.com/pt/blog/transfer-dubrovnik-kotor.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dubrovnik-shuttle-bus.com/blog/dubrovnik-to-kotor-transfer.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dubrovnik-shuttle-bus.com/de/blog/transfer-dubrovnik-kotor.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dubrovnik-shuttle-bus.com/es/blog/traslado-dubrovnik-kotor.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://dubrovnik-shuttle-bus.com/it/blog/transfer-dubrovnik-cattaro-kotor.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://dubrovnik-shuttle-bus.com/pl/blog/transfer-dubrownik-kotor.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://dubrovnik-shuttle-bus.com/pt/blog/transfer-dubrovnik-kotor.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dubrovnik-shuttle-bus.com/blog/dubrovnik-to-kotor-transfer.html"/>
+  </url>
+  <url>
+    <loc>https://dubrovnik-shuttle-bus.com/pt/blog/transfer-dubrovnik-split.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dubrovnik-shuttle-bus.com/blog/dubrovnik-to-split-transfer.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dubrovnik-shuttle-bus.com/de/blog/transfer-dubrovnik-split.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dubrovnik-shuttle-bus.com/es/blog/traslado-dubrovnik-split.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://dubrovnik-shuttle-bus.com/it/blog/transfer-dubrovnik-spalato-split.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://dubrovnik-shuttle-bus.com/pl/blog/transfer-dubrownik-split.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://dubrovnik-shuttle-bus.com/pt/blog/transfer-dubrovnik-split.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dubrovnik-shuttle-bus.com/blog/dubrovnik-to-split-transfer.html"/>
+  </url>
+  <url>
+    <loc>https://dubrovnik-shuttle-bus.com/pt/blog/autocarro-dubrovnik-kotor.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dubrovnik-shuttle-bus.com/blog/dubrovnik-to-kotor-by-bus.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dubrovnik-shuttle-bus.com/de/blog/bus-dubrovnik-kotor.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dubrovnik-shuttle-bus.com/es/blog/autobus-dubrovnik-kotor.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://dubrovnik-shuttle-bus.com/it/blog/autobus-dubrovnik-cattaro-kotor.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://dubrovnik-shuttle-bus.com/pl/blog/autobus-dubrownik-kotor.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://dubrovnik-shuttle-bus.com/pt/blog/autocarro-dubrovnik-kotor.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dubrovnik-shuttle-bus.com/blog/dubrovnik-to-kotor-by-bus.html"/>
+  </url>
+  <url>
+    <loc>https://dubrovnik-shuttle-bus.com/pt/blog/autocarro-dubrovnik-mostar.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dubrovnik-shuttle-bus.com/blog/dubrovnik-to-mostar-by-bus.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dubrovnik-shuttle-bus.com/de/blog/bus-dubrovnik-mostar.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dubrovnik-shuttle-bus.com/es/blog/autobus-dubrovnik-mostar.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://dubrovnik-shuttle-bus.com/it/blog/autobus-dubrovnik-mostar.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://dubrovnik-shuttle-bus.com/pl/blog/autobus-dubrownik-mostar.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://dubrovnik-shuttle-bus.com/pt/blog/autocarro-dubrovnik-mostar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dubrovnik-shuttle-bus.com/blog/dubrovnik-to-mostar-by-bus.html"/>
+  </url>
+  <url>
+    <loc>https://dubrovnik-shuttle-bus.com/pt/terms.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dubrovnik-shuttle-bus.com/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dubrovnik-shuttle-bus.com/de/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dubrovnik-shuttle-bus.com/es/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://dubrovnik-shuttle-bus.com/it/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://dubrovnik-shuttle-bus.com/pl/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://dubrovnik-shuttle-bus.com/pt/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dubrovnik-shuttle-bus.com/terms.html"/>
+  </url>
+  <url>
+    <loc>https://dubrovnik-shuttle-bus.com/pt/privacy.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dubrovnik-shuttle-bus.com/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dubrovnik-shuttle-bus.com/de/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://dubrovnik-shuttle-bus.com/es/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://dubrovnik-shuttle-bus.com/it/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://dubrovnik-shuttle-bus.com/pl/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://dubrovnik-shuttle-bus.com/pt/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dubrovnik-shuttle-bus.com/privacy.html"/>
+  </url>
 </urlset>
