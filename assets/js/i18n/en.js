@@ -110,6 +110,8 @@ window.I18N.en = {
   "summary.vehicle": "Vehicle",
   "summary.luggage": "Luggage",
   "summary.extraBags": "Extra large suitcases",
+  "summary.group": "Group price",
+  "svc.group": "{n} or more together: {price} each",
   "summary.large": "large",
   "summary.cabin": "cabin",
   "summary.special": "special luggage",

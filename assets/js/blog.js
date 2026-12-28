@@ -9,7 +9,7 @@
  * Prices come from BLOG_PRICES below (keep in sync with assets/js/config.js).
  */
 (function () {
-  const PRICES = { shared: 20, car: 45, van: 60, carMax: 3, vanMax: 8, sharedMax: 8 };
+  const PRICES = { shared: 20, groupFrom: 3, group: 14, car: 45, van: 60, carMax: 3, vanMax: 8, sharedMax: 8 };
   const MAP = window.DS_MAP;
   const MAP_SRC = document.body.dataset.mapSrc || "../assets/img/map-dubrovnik.webp";
   const NS = "http://www.w3.org/2000/svg";
@@ -104,14 +104,14 @@
       <div class="bw-bars" role="list"></div>
       <p class="bw-verdict" aria-live="polite"></p>
       <details class="bw-table"><summary>Show as a table</summary><table><thead><tr><th>Travellers</th><th>Shared van</th><th>Private car</th><th>Private minivan</th></tr></thead><tbody></tbody></table></details>
-      <p class="bw-src">One way, airport ↔ Dubrovnik. Shared €${PRICES.shared} per person; private car €${PRICES.car} (up to ${PRICES.carMax}); minivan from €${PRICES.van} (up to ${PRICES.vanMax}).</p>`;
+      <p class="bw-src">One way, airport ↔ Dubrovnik. Shared €${PRICES.shared} per person, or €${PRICES.group} each for ${PRICES.groupFrom} or more; private car €${PRICES.car} (up to ${PRICES.carMax}); minivan from €${PRICES.van} (up to ${PRICES.vanMax}).</p>`;
     const range = box.querySelector("input"), bars = box.querySelector(".bw-bars"), verdict = box.querySelector(".bw-verdict");
     const opts = (n) => [
-      { id: "shared", name: "Shared van", total: PRICES.shared * n, ok: n <= PRICES.sharedMax },
+      { id: "shared", name: "Shared van", total: (n >= PRICES.groupFrom ? PRICES.group : PRICES.shared) * n, ok: n <= PRICES.sharedMax },
       { id: "car", name: "Private car", total: PRICES.car, ok: n <= PRICES.carMax },
       { id: "van", name: "Private minivan", total: PRICES.van, ok: n <= PRICES.vanMax },
     ];
-    const maxTotal = PRICES.shared * 8;
+    const maxTotal = PRICES.group * 8;
     box.querySelector("tbody").innerHTML = Array.from({ length: 8 }, (_, i) => {
       const o = opts(i + 1);
       return `<tr><td>${i + 1}</td>${o.map((x) => `<td>${x.ok ? "€" + x.total : "—"}</td>`).join("")}</tr>`;

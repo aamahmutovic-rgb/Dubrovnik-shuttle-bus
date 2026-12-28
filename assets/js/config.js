@@ -38,6 +38,9 @@ window.SITE_CONFIG = {
   /* Shared (per person) transfer. PLACEHOLDER prices. */
   shared: {
     pricePerAdult: 20,      // adult tickets only (no child fares)
+    groupFrom: 3,           // group price: from this many people on one booking...
+    groupPricePerAdult: 14, // ...each pays this (3 = €42, below the private car at €45). Keep in sync with core.ts, api/lib.php and blog.js.
+    priceFor(n) { return n * (n >= this.groupFrom ? this.groupPricePerAdult : this.pricePerAdult); },
     includedBagsPerPerson: 1, // large suitcases included per passenger (plus one cabin bag)
     extraBagPrice: 3,       // per extra large suitcase
     maxPassengers: 8,

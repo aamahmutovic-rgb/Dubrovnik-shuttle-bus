@@ -140,7 +140,7 @@
       if (s.adults > p.maxPassengers) { q.onRequest = true; q.note = t("summary.sharedMax"); return q; }
       // Included per passenger: one large suitcase and one cabin bag. Extra large suitcases are charged.
       const extraBags = Math.max(0, s.large - p.includedBagsPerPerson * s.adults);
-      const one = s.adults * p.pricePerAdult + extraBags * p.extraBagPrice;
+      const one = p.priceFor(s.adults) + extraBags * p.extraBagPrice;
       q.extraBags = extraBags;
       q.total = one * legs;
       return q;
@@ -213,6 +213,7 @@
       if (st) rows.push([t("summary.stop"), `${st.n}. ${st.label}`]);
     }
     rows.push([t("summary.passengers"), String(s.adults)]);
+    if (s.mode === "shared" && s.adults >= cfg.shared.groupFrom) rows.push([t("summary.group"), `${s.adults} × ${money(cfg.shared.groupPricePerAdult)}`]);
     if (q.vehicle) rows.push([t("summary.vehicle"), t(q.vehicle.labelKey).split(" (")[0]]);
     const lug = [`${s.large} ${t("summary.large")}`, `${s.cabin} ${t("summary.cabin")}`];
     if (s.special) lug.push(t("summary.special"));

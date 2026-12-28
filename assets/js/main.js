@@ -36,14 +36,14 @@
   const photo = (id) => (cfg.vehiclePhotos || {})[id];
   const services = [
     { mode: "shared", id: "shared", name: t("svc.shared"), pax: t("svc.paxShared"), paxNum: "1–" + sh.maxPassengers, bags: t("svc.bagsShared"),
-      price: money(sh.pricePerAdult), per: t("svc.perPerson"), desc: t("svc.desc.shared"), tag: t("svc.tag.shared"),
+      price: money(sh.pricePerAdult), per: t("svc.perPerson"), note: tpl("svc.group", { n: sh.groupFrom, price: money(sh.groupPricePerAdult) }), desc: t("svc.desc.shared"), tag: t("svc.tag.shared"),
       feats: ["svc.f.sharedRide", "svc.f.stops", "svc.f.cancel"], art: "van", img: photo("shared") || photo("van") },
     ...cfg.vehicles.map((v, i) => ({ mode: "private", id: v.id, name: t("svc." + v.id), pax: tpl("svc.pax", { n: v.maxPax }),
       paxNum: (i ? cfg.vehicles[i - 1].maxPax + 1 : 1) + "–" + v.maxPax, bags: tpl("svc.bags", { n: v.maxBags }),
       price: v.price.city == null ? null : money(v.price.city), from: !!v.priceFrom, per: t("svc.perVehicle"), desc: t("svc.desc." + v.id),
       feats: ["svc.f.door", "svc.f.meet", "svc.f.wait", "svc.f.cancel"], art: v.id === "bus" ? "minibus" : v.id, img: photo(v.id) })),
   ];
-  const priceHtml = (s) => s.price == null ? `<strong>${t("svc.onRequest")}</strong>` : `${s.from ? t("summary.from") + " " : ""}<strong>${s.price}</strong> <span class="fare-per">${s.per}</span>`;
+  const priceHtml = (s) => s.price == null ? `<strong>${t("svc.onRequest")}</strong>` : `${s.from ? t("summary.from") + " " : ""}<strong>${s.price}</strong> <span class="fare-per">${s.per}</span>${s.note ? `<br><span class="fare-per">${s.note}</span>` : ""}`;
   const rates = document.querySelector("[data-rates-list]");
   if (rates) rates.innerHTML = services.map((s) => `
       <tr>
