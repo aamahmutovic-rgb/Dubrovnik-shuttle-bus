@@ -4,7 +4,7 @@
  * On English pages, or when a translation is missing, the English text is used as it is.
  */
 window.DS_LANG = (document.documentElement.lang || "en").slice(0, 2);
-window.DS_LOCALE = { en: "en-GB", de: "de-DE", es: "es-ES", it: "it-IT", pl: "pl-PL", pt: "pt-PT" }[window.DS_LANG] || "en-GB";
+window.DS_LOCALE = { en: "en-GB", de: "de-DE", es: "es-ES", it: "it-IT", pl: "pl-PL", pt: "pt-PT", fr: "fr-FR" }[window.DS_LANG] || "en-GB";
 window.tx = (text, vars) => String((window.DS_TX || {})[text] || text).replace(/\{(\w+)\}/g, (m, k) => (vars && k in vars ? vars[k] : m));
 window.DS_eur = (n) => new Intl.NumberFormat(window.DS_LOCALE, { style: "currency", currency: "EUR", minimumFractionDigits: Number.isInteger(n) ? 0 : 2, maximumFractionDigits: 2 }).format(n);
 /* Language menu: closes on a click outside and on Escape. */

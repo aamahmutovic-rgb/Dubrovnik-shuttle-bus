@@ -7,7 +7,7 @@
   const title = document.querySelector("[data-title]");
   if (title) {
     let from = ""; try { from = sessionStorage.getItem("ds_lang") || ""; sessionStorage.removeItem("ds_lang"); } catch { /* private mode */ }
-    if (/^(de|es|it|pl|pt)$/.test(from) && window.DS_LANG === "en") return location.replace(from + "/booking-received.html" + location.search);      // back to the language the guest booked in
+    if (/^(de|es|it|pl|pt|fr)$/.test(from) && window.DS_LANG === "en") return location.replace(from + "/booking-received.html" + location.search);      // back to the language the guest booked in
     const say = (a, b) => { title.textContent = a; document.querySelector("[data-text]").textContent = b; };
     const ref = new URLSearchParams(location.search).get("ref") || "";
     const look = (n) => fetch(`${api}?do=paid&ref=${encodeURIComponent(ref)}`, { headers: cfg.headers() }).then((r) => r.json()).then((r) => {
@@ -28,7 +28,7 @@
   };
   const d = new Date(); f.date.min = new Date(d - d.getTimezoneOffset() * 6e4).toISOString().slice(0, 10);
   const data = () => ({
-    tour: form.dataset.tour, date: f.date.value, address: f.address.value.trim(), passengers: { adults: +f.pax.value }, website: f.website.value,
+    lang: window.DS_LANG || "en", tour: form.dataset.tour, date: f.date.value, address: f.address.value.trim(), passengers: { adults: +f.pax.value }, website: f.website.value,
     options: Object.fromEntries(["medjugorje", "extraStop", "spanishGuide"].filter((k) => f[k]).map((k) => [k, f[k].checked])),
     customer: { name: f.name.value.trim(), phone: f.phone.value.trim(), email: f.email.value.trim(), notes: f.notes.value.trim() },
   });
